@@ -1,0 +1,2785 @@
+{
+  "books": {
+    "00_龙族前传_哀悼之翼": {
+      "source_epub": "龙族全套 共七册（龙族Ⅰ-龙族Ⅳ+龙族前传） (江南 [江南]) (z-lib.org).epub",
+      "total_chars": 56299,
+      "file_count": 11,
+      "chapters": [
+        {
+          "seq": 1,
+          "title": "龙族前传·哀悼之翼",
+          "path": "extracted/00_龙族前传_哀悼之翼/001_龙族前传·哀悼之翼.txt",
+          "chars": 9,
+          "epub_src": "OEBPS/text00144.html"
+        },
+        {
+          "seq": 2,
+          "title": "目录",
+          "path": "extracted/00_龙族前传_哀悼之翼/002_目录.txt",
+          "chars": 45,
+          "epub_src": "OEBPS/text00145.html"
+        },
+        {
+          "seq": 3,
+          "title": "第一章　下午茶",
+          "path": "extracted/00_龙族前传_哀悼之翼/003_第一章_下午茶.txt",
+          "chars": 6163,
+          "epub_src": "OEBPS/text00146.html"
+        },
+        {
+          "seq": 4,
+          "title": "第二章　交易",
+          "path": "extracted/00_龙族前传_哀悼之翼/004_第二章_交易.txt",
+          "chars": 3619,
+          "epub_src": "OEBPS/text00147.html"
+        },
+        {
+          "seq": 5,
+          "title": "第三章　实验",
+          "path": "extracted/00_龙族前传_哀悼之翼/005_第三章_实验.txt",
+          "chars": 13677,
+          "epub_src": "OEBPS/text00148.html"
+        },
+        {
+          "seq": 6,
+          "title": "第四章　战斗",
+          "path": "extracted/00_龙族前传_哀悼之翼/006_第四章_战斗.txt",
+          "chars": 3208,
+          "epub_src": "OEBPS/text00149.html"
+        },
+        {
+          "seq": 7,
+          "title": "第五章　逃亡",
+          "path": "extracted/00_龙族前传_哀悼之翼/007_第五章_逃亡.txt",
+          "chars": 6070,
+          "epub_src": "OEBPS/text00150.html"
+        },
+        {
+          "seq": 8,
+          "title": "第六章　血战",
+          "path": "extracted/00_龙族前传_哀悼之翼/008_第六章_血战.txt",
+          "chars": 3900,
+          "epub_src": "OEBPS/text00151.html"
+        },
+        {
+          "seq": 9,
+          "title": "第七章　勇气",
+          "path": "extracted/00_龙族前传_哀悼之翼/009_第七章_勇气.txt",
+          "chars": 3151,
+          "epub_src": "OEBPS/text00152.html"
+        },
+        {
+          "seq": 10,
+          "title": "第八章　对决",
+          "path": "extracted/00_龙族前传_哀悼之翼/010_第八章_对决.txt",
+          "chars": 15572,
+          "epub_src": "OEBPS/text00153.html"
+        },
+        {
+          "seq": 11,
+          "title": "尾声",
+          "path": "extracted/00_龙族前传_哀悼之翼/011_尾声.txt",
+          "chars": 885,
+          "epub_src": "OEBPS/text00154.html"
+        }
+      ]
+    },
+    "01_龙族I_火之晨曦": {
+      "source_epub": "龙族全套 共七册（龙族Ⅰ-龙族Ⅳ+龙族前传） (江南 [江南]) (z-lib.org).epub",
+      "total_chars": 263722,
+      "file_count": 17,
+      "chapters": [
+        {
+          "seq": 1,
+          "title": "龙族Ⅰ·火之晨曦",
+          "path": "extracted/01_龙族I_火之晨曦/001_龙族Ⅰ·火之晨曦.txt",
+          "chars": 0,
+          "epub_src": "OEBPS/text00001.html"
+        },
+        {
+          "seq": 2,
+          "title": "版权信息",
+          "path": "extracted/01_龙族I_火之晨曦/002_版权信息.txt",
+          "chars": 406,
+          "epub_src": "OEBPS/text00002.html"
+        },
+        {
+          "seq": 3,
+          "title": "纸质版编目数据",
+          "path": "extracted/01_龙族I_火之晨曦/003_纸质版编目数据.txt",
+          "chars": 36,
+          "epub_src": "OEBPS/text00003.html"
+        },
+        {
+          "seq": 4,
+          "title": "目录",
+          "path": "extracted/01_龙族I_火之晨曦/004_目录.txt",
+          "chars": 214,
+          "epub_src": "OEBPS/text00004.html"
+        },
+        {
+          "seq": 5,
+          "title": "开篇",
+          "path": "extracted/01_龙族I_火之晨曦/005_开篇.txt",
+          "chars": 222,
+          "epub_src": "OEBPS/text00005.html"
+        },
+        {
+          "seq": 6,
+          "title": "序章　白帝城",
+          "path": "extracted/01_龙族I_火之晨曦/006_序章_白帝城.txt",
+          "chars": 1467,
+          "epub_src": "OEBPS/text00006.html"
+        },
+        {
+          "seq": 7,
+          "title": "第一幕　卡塞尔之门",
+          "path": "extracted/01_龙族I_火之晨曦/007_第一幕_卡塞尔之门.txt",
+          "chars": 37189,
+          "epub_src": "OEBPS/text00007.html"
+        },
+        {
+          "seq": 8,
+          "title": "第二幕　黄金瞳",
+          "path": "extracted/01_龙族I_火之晨曦/008_第二幕_黄金瞳.txt",
+          "chars": 26206,
+          "epub_src": "OEBPS/text00008.html"
+        },
+        {
+          "seq": 9,
+          "title": "第三幕　恺撒",
+          "path": "extracted/01_龙族I_火之晨曦/009_第三幕_恺撒.txt",
+          "chars": 19740,
+          "epub_src": "OEBPS/text00009.html"
+        },
+        {
+          "seq": 10,
+          "title": "第四幕　青铜城",
+          "path": "extracted/01_龙族I_火之晨曦/010_第四幕_青铜城.txt",
+          "chars": 24517,
+          "epub_src": "OEBPS/text00010.html"
+        },
+        {
+          "seq": 11,
+          "title": "第五幕　龙影",
+          "path": "extracted/01_龙族I_火之晨曦/011_第五幕_龙影.txt",
+          "chars": 20120,
+          "epub_src": "OEBPS/text00011.html"
+        },
+        {
+          "seq": 12,
+          "title": "第六幕　星与花",
+          "path": "extracted/01_龙族I_火之晨曦/012_第六幕_星与花.txt",
+          "chars": 29729,
+          "epub_src": "OEBPS/text00012.html"
+        },
+        {
+          "seq": 13,
+          "title": "第七幕　弟弟",
+          "path": "extracted/01_龙族I_火之晨曦/013_第七幕_弟弟.txt",
+          "chars": 21288,
+          "epub_src": "OEBPS/text00013.html"
+        },
+        {
+          "seq": 14,
+          "title": "第八幕　哥哥",
+          "path": "extracted/01_龙族I_火之晨曦/014_第八幕_哥哥.txt",
+          "chars": 28552,
+          "epub_src": "OEBPS/text00014.html"
+        },
+        {
+          "seq": 15,
+          "title": "第九幕　龙墓",
+          "path": "extracted/01_龙族I_火之晨曦/015_第九幕_龙墓.txt",
+          "chars": 24312,
+          "epub_src": "OEBPS/text00015.html"
+        },
+        {
+          "seq": 16,
+          "title": "第十幕　七宗罪",
+          "path": "extracted/01_龙族I_火之晨曦/016_第十幕_七宗罪.txt",
+          "chars": 20823,
+          "epub_src": "OEBPS/text00016.html"
+        },
+        {
+          "seq": 17,
+          "title": "尾声",
+          "path": "extracted/01_龙族I_火之晨曦/017_尾声.txt",
+          "chars": 8901,
+          "epub_src": "OEBPS/text00017.html"
+        }
+      ]
+    },
+    "02_龙族II_悼亡者之瞳": {
+      "source_epub": "龙族全套 共七册（龙族Ⅰ-龙族Ⅳ+龙族前传） (江南 [江南]) (z-lib.org).epub",
+      "total_chars": 414444,
+      "file_count": 27,
+      "chapters": [
+        {
+          "seq": 1,
+          "title": "龙族Ⅱ·悼亡者之瞳",
+          "path": "extracted/02_龙族II_悼亡者之瞳/001_龙族Ⅱ·悼亡者之瞳.txt",
+          "chars": 0,
+          "epub_src": "OEBPS/text00018.html"
+        },
+        {
+          "seq": 2,
+          "title": "版权信息",
+          "path": "extracted/02_龙族II_悼亡者之瞳/002_版权信息.txt",
+          "chars": 407,
+          "epub_src": "OEBPS/text00019.html"
+        },
+        {
+          "seq": 3,
+          "title": "纸质版编目数据",
+          "path": "extracted/02_龙族II_悼亡者之瞳/003_纸质版编目数据.txt",
+          "chars": 38,
+          "epub_src": "OEBPS/text00020.html"
+        },
+        {
+          "seq": 4,
+          "title": "目录",
+          "path": "extracted/02_龙族II_悼亡者之瞳/004_目录.txt",
+          "chars": 537,
+          "epub_src": "OEBPS/text00021.html"
+        },
+        {
+          "seq": 5,
+          "title": "开篇",
+          "path": "extracted/02_龙族II_悼亡者之瞳/005_开篇.txt",
+          "chars": 198,
+          "epub_src": "OEBPS/text00022.html"
+        },
+        {
+          "seq": 6,
+          "title": "序幕　雨落狂流之暗",
+          "path": "extracted/02_龙族II_悼亡者之瞳/006_序幕_雨落狂流之暗.txt",
+          "chars": 20650,
+          "epub_src": "OEBPS/text00023.html"
+        },
+        {
+          "seq": 7,
+          "title": "第一幕　生日蛋糕就是青春的墓碑",
+          "path": "extracted/02_龙族II_悼亡者之瞳/007_第一幕_生日蛋糕就是青春的墓碑.txt",
+          "chars": 16457,
+          "epub_src": "OEBPS/text00024.html"
+        },
+        {
+          "seq": 8,
+          "title": "第二幕　同学少年都不贱",
+          "path": "extracted/02_龙族II_悼亡者之瞳/008_第二幕_同学少年都不贱.txt",
+          "chars": 20710,
+          "epub_src": "OEBPS/text00025.html"
+        },
+        {
+          "seq": 9,
+          "title": "第三幕　悬赏",
+          "path": "extracted/02_龙族II_悼亡者之瞳/009_第三幕_悬赏.txt",
+          "chars": 18291,
+          "epub_src": "OEBPS/text00026.html"
+        },
+        {
+          "seq": 10,
+          "title": "第四幕　炎魔刀舞",
+          "path": "extracted/02_龙族II_悼亡者之瞳/010_第四幕_炎魔刀舞.txt",
+          "chars": 28822,
+          "epub_src": "OEBPS/text00027.html"
+        },
+        {
+          "seq": 11,
+          "title": "第五幕　蒲公英",
+          "path": "extracted/02_龙族II_悼亡者之瞳/011_第五幕_蒲公英.txt",
+          "chars": 26008,
+          "epub_src": "OEBPS/text00028.html"
+        },
+        {
+          "seq": 12,
+          "title": "第六幕　防火防盗防师兄",
+          "path": "extracted/02_龙族II_悼亡者之瞳/012_第六幕_防火防盗防师兄.txt",
+          "chars": 12010,
+          "epub_src": "OEBPS/text00029.html"
+        },
+        {
+          "seq": 13,
+          "title": "第七幕　群龙的盛宴",
+          "path": "extracted/02_龙族II_悼亡者之瞳/013_第七幕_群龙的盛宴.txt",
+          "chars": 21734,
+          "epub_src": "OEBPS/text00030.html"
+        },
+        {
+          "seq": 14,
+          "title": "第八幕　康河上的叹息",
+          "path": "extracted/02_龙族II_悼亡者之瞳/014_第八幕_康河上的叹息.txt",
+          "chars": 18125,
+          "epub_src": "OEBPS/text00031.html"
+        },
+        {
+          "seq": 15,
+          "title": "第九幕　中庭坠落",
+          "path": "extracted/02_龙族II_悼亡者之瞳/015_第九幕_中庭坠落.txt",
+          "chars": 13273,
+          "epub_src": "OEBPS/text00032.html"
+        },
+        {
+          "seq": 16,
+          "title": "第十幕　守夜人",
+          "path": "extracted/02_龙族II_悼亡者之瞳/016_第十幕_守夜人.txt",
+          "chars": 21164,
+          "epub_src": "OEBPS/text00033.html"
+        },
+        {
+          "seq": 17,
+          "title": "第十一幕　婚约",
+          "path": "extracted/02_龙族II_悼亡者之瞳/017_第十一幕_婚约.txt",
+          "chars": 16558,
+          "epub_src": "OEBPS/text00034.html"
+        },
+        {
+          "seq": 18,
+          "title": "第十二幕　龙骨十字",
+          "path": "extracted/02_龙族II_悼亡者之瞳/018_第十二幕_龙骨十字.txt",
+          "chars": 22019,
+          "epub_src": "OEBPS/text00035.html"
+        },
+        {
+          "seq": 19,
+          "title": "第十三幕　血统契约",
+          "path": "extracted/02_龙族II_悼亡者之瞳/019_第十三幕_血统契约.txt",
+          "chars": 17149,
+          "epub_src": "OEBPS/text00036.html"
+        },
+        {
+          "seq": 20,
+          "title": "第十四幕　罪与罚",
+          "path": "extracted/02_龙族II_悼亡者之瞳/020_第十四幕_罪与罚.txt",
+          "chars": 17190,
+          "epub_src": "OEBPS/text00037.html"
+        },
+        {
+          "seq": 21,
+          "title": "第十五幕　幕后的人",
+          "path": "extracted/02_龙族II_悼亡者之瞳/021_第十五幕_幕后的人.txt",
+          "chars": 16253,
+          "epub_src": "OEBPS/text00038.html"
+        },
+        {
+          "seq": 22,
+          "title": "第十六幕　It’s a Beautiful Day",
+          "path": "extracted/02_龙族II_悼亡者之瞳/022_第十六幕_It’s_a_Beautiful_Day.txt",
+          "chars": 13679,
+          "epub_src": "OEBPS/text00039.html"
+        },
+        {
+          "seq": 23,
+          "title": "第十七幕　悲剧舞台",
+          "path": "extracted/02_龙族II_悼亡者之瞳/023_第十七幕_悲剧舞台.txt",
+          "chars": 14794,
+          "epub_src": "OEBPS/text00040.html"
+        },
+        {
+          "seq": 24,
+          "title": "第十八幕　迷宫",
+          "path": "extracted/02_龙族II_悼亡者之瞳/024_第十八幕_迷宫.txt",
+          "chars": 23329,
+          "epub_src": "OEBPS/text00041.html"
+        },
+        {
+          "seq": 25,
+          "title": "第十九幕　耶梦加得",
+          "path": "extracted/02_龙族II_悼亡者之瞳/025_第十九幕_耶梦加得.txt",
+          "chars": 26637,
+          "epub_src": "OEBPS/text00042.html"
+        },
+        {
+          "seq": 26,
+          "title": "第二十幕　凡王之血必以剑终",
+          "path": "extracted/02_龙族II_悼亡者之瞳/026_第二十幕_凡王之血必以剑终.txt",
+          "chars": 22926,
+          "epub_src": "OEBPS/text00043.html"
+        },
+        {
+          "seq": 27,
+          "title": "尾声　每个人的心里都有个死小孩",
+          "path": "extracted/02_龙族II_悼亡者之瞳/027_尾声_每个人的心里都有个死小孩.txt",
+          "chars": 5486,
+          "epub_src": "OEBPS/text00044.html"
+        }
+      ]
+    },
+    "03_龙族III_黑月之潮_上": {
+      "source_epub": "龙族全套 共七册（龙族Ⅰ-龙族Ⅳ+龙族前传） (江南 [江南]) (z-lib.org).epub",
+      "total_chars": 319033,
+      "file_count": 30,
+      "chapters": [
+        {
+          "seq": 1,
+          "title": "龙族Ⅲ·黑月之潮（上）",
+          "path": "extracted/03_龙族III_黑月之潮_上/001_龙族Ⅲ·黑月之潮（上）.txt",
+          "chars": 0,
+          "epub_src": "OEBPS/text00045.html"
+        },
+        {
+          "seq": 2,
+          "title": "版权信息",
+          "path": "extracted/03_龙族III_黑月之潮_上/002_版权信息.txt",
+          "chars": 410,
+          "epub_src": "OEBPS/text00046.html"
+        },
+        {
+          "seq": 3,
+          "title": "纸质版编目数据",
+          "path": "extracted/03_龙族III_黑月之潮_上/003_纸质版编目数据.txt",
+          "chars": 37,
+          "epub_src": "OEBPS/text00047.html"
+        },
+        {
+          "seq": 4,
+          "title": "目录",
+          "path": "extracted/03_龙族III_黑月之潮_上/004_目录.txt",
+          "chars": 513,
+          "epub_src": "OEBPS/text00048.html"
+        },
+        {
+          "seq": 5,
+          "title": "序言",
+          "path": "extracted/03_龙族III_黑月之潮_上/005_序言.txt",
+          "chars": 62,
+          "epub_src": "OEBPS/text00049.html"
+        },
+        {
+          "seq": 6,
+          "title": "前传 · 冰海王座",
+          "path": "extracted/03_龙族III_黑月之潮_上/006_前传_·_冰海王座.txt",
+          "chars": 7,
+          "epub_src": "OEBPS/text00050.html"
+        },
+        {
+          "seq": 7,
+          "title": "楔子",
+          "path": "extracted/03_龙族III_黑月之潮_上/007_楔子.txt",
+          "chars": 947,
+          "epub_src": "OEBPS/text00051.html"
+        },
+        {
+          "seq": 8,
+          "title": "第一章　钦差大臣",
+          "path": "extracted/03_龙族III_黑月之潮_上/008_第一章_钦差大臣.txt",
+          "chars": 7389,
+          "epub_src": "OEBPS/text00052.html"
+        },
+        {
+          "seq": 9,
+          "title": "第二章　末代皇孙",
+          "path": "extracted/03_龙族III_黑月之潮_上/009_第二章_末代皇孙.txt",
+          "chars": 14155,
+          "epub_src": "OEBPS/text00053.html"
+        },
+        {
+          "seq": 10,
+          "title": "第三章　零号",
+          "path": "extracted/03_龙族III_黑月之潮_上/010_第三章_零号.txt",
+          "chars": 10737,
+          "epub_src": "OEBPS/text00054.html"
+        },
+        {
+          "seq": 11,
+          "title": "第四章　誓言",
+          "path": "extracted/03_龙族III_黑月之潮_上/011_第四章_誓言.txt",
+          "chars": 8573,
+          "epub_src": "OEBPS/text00055.html"
+        },
+        {
+          "seq": 12,
+          "title": "第五章　燃烧的圣诞夜",
+          "path": "extracted/03_龙族III_黑月之潮_上/012_第五章_燃烧的圣诞夜.txt",
+          "chars": 14732,
+          "epub_src": "OEBPS/text00056.html"
+        },
+        {
+          "seq": 13,
+          "title": "第六章　王的裁决",
+          "path": "extracted/03_龙族III_黑月之潮_上/013_第六章_王的裁决.txt",
+          "chars": 8504,
+          "epub_src": "OEBPS/text00057.html"
+        },
+        {
+          "seq": 14,
+          "title": "第七章　新约",
+          "path": "extracted/03_龙族III_黑月之潮_上/014_第七章_新约.txt",
+          "chars": 10915,
+          "epub_src": "OEBPS/text00058.html"
+        },
+        {
+          "seq": 15,
+          "title": "正传 · 黑月之潮（上）",
+          "path": "extracted/03_龙族III_黑月之潮_上/015_正传_·_黑月之潮（上）.txt",
+          "chars": 13,
+          "epub_src": "OEBPS/text00059.html"
+        },
+        {
+          "seq": 16,
+          "title": "第一章　世纪婚礼",
+          "path": "extracted/03_龙族III_黑月之潮_上/016_第一章_世纪婚礼.txt",
+          "chars": 5086,
+          "epub_src": "OEBPS/text00060.html"
+        },
+        {
+          "seq": 17,
+          "title": "第二章　无解之结",
+          "path": "extracted/03_龙族III_黑月之潮_上/017_第二章_无解之结.txt",
+          "chars": 11364,
+          "epub_src": "OEBPS/text00061.html"
+        },
+        {
+          "seq": 18,
+          "title": "第三章　战鼓之心",
+          "path": "extracted/03_龙族III_黑月之潮_上/018_第三章_战鼓之心.txt",
+          "chars": 9247,
+          "epub_src": "OEBPS/text00062.html"
+        },
+        {
+          "seq": 19,
+          "title": "第四章　黑海白月",
+          "path": "extracted/03_龙族III_黑月之潮_上/019_第四章_黑海白月.txt",
+          "chars": 8820,
+          "epub_src": "OEBPS/text00063.html"
+        },
+        {
+          "seq": 20,
+          "title": "第五章　日本分部",
+          "path": "extracted/03_龙族III_黑月之潮_上/020_第五章_日本分部.txt",
+          "chars": 32965,
+          "epub_src": "OEBPS/text00064.html"
+        },
+        {
+          "seq": 21,
+          "title": "第六章　王牌组合",
+          "path": "extracted/03_龙族III_黑月之潮_上/021_第六章_王牌组合.txt",
+          "chars": 18303,
+          "epub_src": "OEBPS/text00065.html"
+        },
+        {
+          "seq": 22,
+          "title": "第七章　黄泉之路",
+          "path": "extracted/03_龙族III_黑月之潮_上/022_第七章_黄泉之路.txt",
+          "chars": 17583,
+          "epub_src": "OEBPS/text00066.html"
+        },
+        {
+          "seq": 23,
+          "title": "第八章　极乐天都",
+          "path": "extracted/03_龙族III_黑月之潮_上/023_第八章_极乐天都.txt",
+          "chars": 10087,
+          "epub_src": "OEBPS/text00067.html"
+        },
+        {
+          "seq": 24,
+          "title": "第九章　源氏重工",
+          "path": "extracted/03_龙族III_黑月之潮_上/024_第九章_源氏重工.txt",
+          "chars": 16998,
+          "epub_src": "OEBPS/text00068.html"
+        },
+        {
+          "seq": 25,
+          "title": "第十章　每只象龟心中都有一处温暖的水坑",
+          "path": "extracted/03_龙族III_黑月之潮_上/025_第十章_每只象龟心中都有一处温暖的水坑.txt",
+          "chars": 21587,
+          "epub_src": "OEBPS/text00069.html"
+        },
+        {
+          "seq": 26,
+          "title": "第十一章　格陵兰阴影",
+          "path": "extracted/03_龙族III_黑月之潮_上/026_第十一章_格陵兰阴影.txt",
+          "chars": 19655,
+          "epub_src": "OEBPS/text00070.html"
+        },
+        {
+          "seq": 27,
+          "title": "第十二章　亚种",
+          "path": "extracted/03_龙族III_黑月之潮_上/027_第十二章_亚种.txt",
+          "chars": 24418,
+          "epub_src": "OEBPS/text00071.html"
+        },
+        {
+          "seq": 28,
+          "title": "第十三章　葬神之所",
+          "path": "extracted/03_龙族III_黑月之潮_上/028_第十三章_葬神之所.txt",
+          "chars": 11115,
+          "epub_src": "OEBPS/text00072.html"
+        },
+        {
+          "seq": 29,
+          "title": "第十四章　王的血祭",
+          "path": "extracted/03_龙族III_黑月之潮_上/029_第十四章_王的血祭.txt",
+          "chars": 7594,
+          "epub_src": "OEBPS/text00073.html"
+        },
+        {
+          "seq": 30,
+          "title": "第十五章　潜龙升空之海",
+          "path": "extracted/03_龙族III_黑月之潮_上/030_第十五章_潜龙升空之海.txt",
+          "chars": 27217,
+          "epub_src": "OEBPS/text00074.html"
+        }
+      ]
+    },
+    "04_龙族III_黑月之潮_中": {
+      "source_epub": "龙族全套 共七册（龙族Ⅰ-龙族Ⅳ+龙族前传） (江南 [江南]) (z-lib.org).epub",
+      "total_chars": 324966,
+      "file_count": 17,
+      "chapters": [
+        {
+          "seq": 1,
+          "title": "龙族Ⅲ·黑月之潮（中）",
+          "path": "extracted/04_龙族III_黑月之潮_中/001_龙族Ⅲ·黑月之潮（中）.txt",
+          "chars": 0,
+          "epub_src": "OEBPS/text00075.html"
+        },
+        {
+          "seq": 2,
+          "title": "版权信息",
+          "path": "extracted/04_龙族III_黑月之潮_中/002_版权信息.txt",
+          "chars": 410,
+          "epub_src": "OEBPS/text00076.html"
+        },
+        {
+          "seq": 3,
+          "title": "纸质版编目数据",
+          "path": "extracted/04_龙族III_黑月之潮_中/003_纸质版编目数据.txt",
+          "chars": 36,
+          "epub_src": "OEBPS/text00077.html"
+        },
+        {
+          "seq": 4,
+          "title": "目录",
+          "path": "extracted/04_龙族III_黑月之潮_中/004_目录.txt",
+          "chars": 307,
+          "epub_src": "OEBPS/text00078.html"
+        },
+        {
+          "seq": 5,
+          "title": "序言",
+          "path": "extracted/04_龙族III_黑月之潮_中/005_序言.txt",
+          "chars": 62,
+          "epub_src": "OEBPS/text00079.html"
+        },
+        {
+          "seq": 6,
+          "title": "正传 · 黑月之潮（中）",
+          "path": "extracted/04_龙族III_黑月之潮_中/006_正传_·_黑月之潮（中）.txt",
+          "chars": 13,
+          "epub_src": "OEBPS/text00080.html"
+        },
+        {
+          "seq": 7,
+          "title": "第一章　风与潮之夜",
+          "path": "extracted/04_龙族III_黑月之潮_中/007_第一章_风与潮之夜.txt",
+          "chars": 14361,
+          "epub_src": "OEBPS/text00081.html"
+        },
+        {
+          "seq": 8,
+          "title": "第二章　浩劫的轮回",
+          "path": "extracted/04_龙族III_黑月之潮_中/008_第二章_浩劫的轮回.txt",
+          "chars": 13056,
+          "epub_src": "OEBPS/text00082.html"
+        },
+        {
+          "seq": 9,
+          "title": "第三章　老板",
+          "path": "extracted/04_龙族III_黑月之潮_中/009_第三章_老板.txt",
+          "chars": 11009,
+          "epub_src": "OEBPS/text00083.html"
+        },
+        {
+          "seq": 10,
+          "title": "第四章　檀香味头发的女孩",
+          "path": "extracted/04_龙族III_黑月之潮_中/010_第四章_檀香味头发的女孩.txt",
+          "chars": 62134,
+          "epub_src": "OEBPS/text00084.html"
+        },
+        {
+          "seq": 11,
+          "title": "第五章　荆棘丛中的男孩",
+          "path": "extracted/04_龙族III_黑月之潮_中/011_第五章_荆棘丛中的男孩.txt",
+          "chars": 45564,
+          "epub_src": "OEBPS/text00085.html"
+        },
+        {
+          "seq": 12,
+          "title": "第六章　男人的花道",
+          "path": "extracted/04_龙族III_黑月之潮_中/012_第六章_男人的花道.txt",
+          "chars": 31159,
+          "epub_src": "OEBPS/text00086.html"
+        },
+        {
+          "seq": 13,
+          "title": "第七章　樱花与红莲",
+          "path": "extracted/04_龙族III_黑月之潮_中/013_第七章_樱花与红莲.txt",
+          "chars": 15052,
+          "epub_src": "OEBPS/text00087.html"
+        },
+        {
+          "seq": 14,
+          "title": "第八章　进击的老鼠队",
+          "path": "extracted/04_龙族III_黑月之潮_中/014_第八章_进击的老鼠队.txt",
+          "chars": 18127,
+          "epub_src": "OEBPS/text00088.html"
+        },
+        {
+          "seq": 15,
+          "title": "第九章　神国画卷",
+          "path": "extracted/04_龙族III_黑月之潮_中/015_第九章_神国画卷.txt",
+          "chars": 40243,
+          "epub_src": "OEBPS/text00089.html"
+        },
+        {
+          "seq": 16,
+          "title": "第十章　正义的朋友",
+          "path": "extracted/04_龙族III_黑月之潮_中/016_第十章_正义的朋友.txt",
+          "chars": 45807,
+          "epub_src": "OEBPS/text00090.html"
+        },
+        {
+          "seq": 17,
+          "title": "第十一章　末代皇帝&最后一个克格勃",
+          "path": "extracted/04_龙族III_黑月之潮_中/017_第十一章_末代皇帝&最后一个克格勃.txt",
+          "chars": 27626,
+          "epub_src": "OEBPS/text00091.html"
+        }
+      ]
+    },
+    "05_龙族III_黑月之潮_下": {
+      "source_epub": "龙族全套 共七册（龙族Ⅰ-龙族Ⅳ+龙族前传） (江南 [江南]) (z-lib.org).epub",
+      "total_chars": 496545,
+      "file_count": 30,
+      "chapters": [
+        {
+          "seq": 1,
+          "title": "龙族Ⅲ·黑月之潮（下）",
+          "path": "extracted/05_龙族III_黑月之潮_下/001_龙族Ⅲ·黑月之潮（下）.txt",
+          "chars": 0,
+          "epub_src": "OEBPS/text00092.html"
+        },
+        {
+          "seq": 2,
+          "title": "版权信息",
+          "path": "extracted/05_龙族III_黑月之潮_下/002_版权信息.txt",
+          "chars": 422,
+          "epub_src": "OEBPS/text00093.html"
+        },
+        {
+          "seq": 3,
+          "title": "纸质版编目数据",
+          "path": "extracted/05_龙族III_黑月之潮_下/003_纸质版编目数据.txt",
+          "chars": 37,
+          "epub_src": "OEBPS/text00094.html"
+        },
+        {
+          "seq": 4,
+          "title": "目录",
+          "path": "extracted/05_龙族III_黑月之潮_下/004_目录.txt",
+          "chars": 578,
+          "epub_src": "OEBPS/text00095.html"
+        },
+        {
+          "seq": 5,
+          "title": "序言",
+          "path": "extracted/05_龙族III_黑月之潮_下/005_序言.txt",
+          "chars": 62,
+          "epub_src": "OEBPS/text00096.html"
+        },
+        {
+          "seq": 6,
+          "title": "龙族III · 黑月之潮（下）",
+          "path": "extracted/05_龙族III_黑月之潮_下/006_龙族III_·_黑月之潮（下）.txt",
+          "chars": 13,
+          "epub_src": "OEBPS/text00097.html"
+        },
+        {
+          "seq": 7,
+          "title": "第一章　源家次子",
+          "path": "extracted/05_龙族III_黑月之潮_下/007_第一章_源家次子.txt",
+          "chars": 13341,
+          "epub_src": "OEBPS/text00098.html"
+        },
+        {
+          "seq": 8,
+          "title": "第二章　东京爱情故事",
+          "path": "extracted/05_龙族III_黑月之潮_下/008_第二章_东京爱情故事.txt",
+          "chars": 14885,
+          "epub_src": "OEBPS/text00100.html"
+        },
+        {
+          "seq": 9,
+          "title": "第三章　古事记",
+          "path": "extracted/05_龙族III_黑月之潮_下/009_第三章_古事记.txt",
+          "chars": 8409,
+          "epub_src": "OEBPS/text00101.html"
+        },
+        {
+          "seq": 10,
+          "title": "第四章　黑天鹅港的幽灵",
+          "path": "extracted/05_龙族III_黑月之潮_下/010_第四章_黑天鹅港的幽灵.txt",
+          "chars": 17713,
+          "epub_src": "OEBPS/text00102.html"
+        },
+        {
+          "seq": 11,
+          "title": "第五章　井中枯鬼",
+          "path": "extracted/05_龙族III_黑月之潮_下/011_第五章_井中枯鬼.txt",
+          "chars": 9527,
+          "epub_src": "OEBPS/text00103.html"
+        },
+        {
+          "seq": 12,
+          "title": "第六章　真红之土",
+          "path": "extracted/05_龙族III_黑月之潮_下/012_第六章_真红之土.txt",
+          "chars": 17132,
+          "epub_src": "OEBPS/text00104.html"
+        },
+        {
+          "seq": 13,
+          "title": "第七章　怪兽组合",
+          "path": "extracted/05_龙族III_黑月之潮_下/013_第七章_怪兽组合.txt",
+          "chars": 9217,
+          "epub_src": "OEBPS/text00105.html"
+        },
+        {
+          "seq": 14,
+          "title": "第八章　家庭晚宴",
+          "path": "extracted/05_龙族III_黑月之潮_下/014_第八章_家庭晚宴.txt",
+          "chars": 40117,
+          "epub_src": "OEBPS/text00106.html"
+        },
+        {
+          "seq": 15,
+          "title": "第九章　我们都是小怪兽",
+          "path": "extracted/05_龙族III_黑月之潮_下/015_第九章_我们都是小怪兽.txt",
+          "chars": 14720,
+          "epub_src": "OEBPS/text00107.html"
+        },
+        {
+          "seq": 16,
+          "title": "第十章　迎着阳光盛大逃亡",
+          "path": "extracted/05_龙族III_黑月之潮_下/016_第十章_迎着阳光盛大逃亡.txt",
+          "chars": 21707,
+          "epub_src": "OEBPS/text00108.html"
+        },
+        {
+          "seq": 17,
+          "title": "第十一章　来自北极的故人",
+          "path": "extracted/05_龙族III_黑月之潮_下/017_第十一章_来自北极的故人.txt",
+          "chars": 13714,
+          "epub_src": "OEBPS/text00109.html"
+        },
+        {
+          "seq": 18,
+          "title": "第十二章　无天无地之所",
+          "path": "extracted/05_龙族III_黑月之潮_下/018_第十二章_无天无地之所.txt",
+          "chars": 8847,
+          "epub_src": "OEBPS/text00110.html"
+        },
+        {
+          "seq": 19,
+          "title": "第十三章　刺王杀驾之夜",
+          "path": "extracted/05_龙族III_黑月之潮_下/019_第十三章_刺王杀驾之夜.txt",
+          "chars": 23876,
+          "epub_src": "OEBPS/text00111.html"
+        },
+        {
+          "seq": 20,
+          "title": "第十四章　樱之坠",
+          "path": "extracted/05_龙族III_黑月之潮_下/020_第十四章_樱之坠.txt",
+          "chars": 18679,
+          "epub_src": "OEBPS/text00112.html"
+        },
+        {
+          "seq": 21,
+          "title": "第十五章　鬼之路",
+          "path": "extracted/05_龙族III_黑月之潮_下/021_第十五章_鬼之路.txt",
+          "chars": 17069,
+          "epub_src": "OEBPS/text00113.html"
+        },
+        {
+          "seq": 22,
+          "title": "第十六章　神陨",
+          "path": "extracted/05_龙族III_黑月之潮_下/022_第十六章_神陨.txt",
+          "chars": 30167,
+          "epub_src": "OEBPS/text00114.html"
+        },
+        {
+          "seq": 23,
+          "title": "第十七章　老板娘",
+          "path": "extracted/05_龙族III_黑月之潮_下/023_第十七章_老板娘.txt",
+          "chars": 13927,
+          "epub_src": "OEBPS/text00115.html"
+        },
+        {
+          "seq": 24,
+          "title": "第十八章　风与潮之夜（II）",
+          "path": "extracted/05_龙族III_黑月之潮_下/024_第十八章_风与潮之夜（II）.txt",
+          "chars": 40760,
+          "epub_src": "OEBPS/text00116.html"
+        },
+        {
+          "seq": 25,
+          "title": "第十九章　达摩克利斯之剑",
+          "path": "extracted/05_龙族III_黑月之潮_下/025_第十九章_达摩克利斯之剑.txt",
+          "chars": 57306,
+          "epub_src": "OEBPS/text00117.html"
+        },
+        {
+          "seq": 26,
+          "title": "第二十章　漆黑之日",
+          "path": "extracted/05_龙族III_黑月之潮_下/026_第二十章_漆黑之日.txt",
+          "chars": 32484,
+          "epub_src": "OEBPS/text00118.html"
+        },
+        {
+          "seq": 27,
+          "title": "第二十一章　小丑",
+          "path": "extracted/05_龙族III_黑月之潮_下/027_第二十一章_小丑.txt",
+          "chars": 19378,
+          "epub_src": "OEBPS/text00119.html"
+        },
+        {
+          "seq": 28,
+          "title": "第二十二章　樱怒之日",
+          "path": "extracted/05_龙族III_黑月之潮_下/028_第二十二章_樱怒之日.txt",
+          "chars": 23685,
+          "epub_src": "OEBPS/text00120.html"
+        },
+        {
+          "seq": 29,
+          "title": "第二十三章　天谴",
+          "path": "extracted/05_龙族III_黑月之潮_下/029_第二十三章_天谴.txt",
+          "chars": 20176,
+          "epub_src": "OEBPS/text00121.html"
+        },
+        {
+          "seq": 30,
+          "title": "尾声　さよなら，Friends",
+          "path": "extracted/05_龙族III_黑月之潮_下/030_尾声_さよなら，Friends.txt",
+          "chars": 8597,
+          "epub_src": "OEBPS/text00122.html"
+        }
+      ]
+    },
+    "06_龙族IV_奥丁之渊": {
+      "source_epub": "龙族全套 共七册（龙族Ⅰ-龙族Ⅳ+龙族前传） (江南 [江南]) (z-lib.org).epub",
+      "total_chars": 327260,
+      "file_count": 20,
+      "chapters": [
+        {
+          "seq": 1,
+          "title": "龙族 IV ·奥丁之渊",
+          "path": "extracted/06_龙族IV_奥丁之渊/001_龙族_IV_·奥丁之渊.txt",
+          "chars": 0,
+          "epub_src": "OEBPS/text00123.html"
+        },
+        {
+          "seq": 2,
+          "title": "目录",
+          "path": "extracted/06_龙族IV_奥丁之渊/002_目录.txt",
+          "chars": 446,
+          "epub_src": "OEBPS/text00124.html"
+        },
+        {
+          "seq": 3,
+          "title": "序言",
+          "path": "extracted/06_龙族IV_奥丁之渊/003_序言.txt",
+          "chars": 150,
+          "epub_src": "OEBPS/text00125.html"
+        },
+        {
+          "seq": 4,
+          "title": "楔子　通往世界尽头的航路",
+          "path": "extracted/06_龙族IV_奥丁之渊/004_楔子_通往世界尽头的航路.txt",
+          "chars": 37473,
+          "epub_src": "OEBPS/text00127.html"
+        },
+        {
+          "seq": 5,
+          "title": "第一章　狂欢夜之舞",
+          "path": "extracted/06_龙族IV_奥丁之渊/005_第一章_狂欢夜之舞.txt",
+          "chars": 15540,
+          "epub_src": "OEBPS/text00128.html"
+        },
+        {
+          "seq": 6,
+          "title": "第二章　十五岁少年的葬礼",
+          "path": "extracted/06_龙族IV_奥丁之渊/006_第二章_十五岁少年的葬礼.txt",
+          "chars": 14498,
+          "epub_src": "OEBPS/text00129.html"
+        },
+        {
+          "seq": 7,
+          "title": "第三章　新娘养成学院",
+          "path": "extracted/06_龙族IV_奥丁之渊/007_第三章_新娘养成学院.txt",
+          "chars": 34841,
+          "epub_src": "OEBPS/text00130.html"
+        },
+        {
+          "seq": 8,
+          "title": "第四章　元老",
+          "path": "extracted/06_龙族IV_奥丁之渊/008_第四章_元老.txt",
+          "chars": 27437,
+          "epub_src": "OEBPS/text00131.html"
+        },
+        {
+          "seq": 9,
+          "title": "第五章　恰同学少年",
+          "path": "extracted/06_龙族IV_奥丁之渊/009_第五章_恰同学少年.txt",
+          "chars": 24368,
+          "epub_src": "OEBPS/text00132.html"
+        },
+        {
+          "seq": 10,
+          "title": "第六章　苏小妍",
+          "path": "extracted/06_龙族IV_奥丁之渊/010_第六章_苏小妍.txt",
+          "chars": 12657,
+          "epub_src": "OEBPS/text00133.html"
+        },
+        {
+          "seq": 11,
+          "title": "第七章　尼伯龙根之门",
+          "path": "extracted/06_龙族IV_奥丁之渊/011_第七章_尼伯龙根之门.txt",
+          "chars": 20062,
+          "epub_src": "OEBPS/text00134.html"
+        },
+        {
+          "seq": 12,
+          "title": "第八章　奥丁的阴影",
+          "path": "extracted/06_龙族IV_奥丁之渊/012_第八章_奥丁的阴影.txt",
+          "chars": 13536,
+          "epub_src": "OEBPS/text00135.html"
+        },
+        {
+          "seq": 13,
+          "title": "第九章　无限循环之梦",
+          "path": "extracted/06_龙族IV_奥丁之渊/013_第九章_无限循环之梦.txt",
+          "chars": 16304,
+          "epub_src": "OEBPS/text00136.html"
+        },
+        {
+          "seq": 14,
+          "title": "第十章　楚天骄",
+          "path": "extracted/06_龙族IV_奥丁之渊/014_第十章_楚天骄.txt",
+          "chars": 22425,
+          "epub_src": "OEBPS/text00137.html"
+        },
+        {
+          "seq": 15,
+          "title": "第十一章　邵公子的夏季攻略",
+          "path": "extracted/06_龙族IV_奥丁之渊/015_第十一章_邵公子的夏季攻略.txt",
+          "chars": 16439,
+          "epub_src": "OEBPS/text00138.html"
+        },
+        {
+          "seq": 16,
+          "title": "第十二章　苏晓樯的夏季攻略",
+          "path": "extracted/06_龙族IV_奥丁之渊/016_第十二章_苏晓樯的夏季攻略.txt",
+          "chars": 26419,
+          "epub_src": "OEBPS/text00139.html"
+        },
+        {
+          "seq": 17,
+          "title": "第十三章　猎人小屋",
+          "path": "extracted/06_龙族IV_奥丁之渊/017_第十三章_猎人小屋.txt",
+          "chars": 13367,
+          "epub_src": "OEBPS/text00140.html"
+        },
+        {
+          "seq": 18,
+          "title": "第十四章　亡命之徒无路可退",
+          "path": "extracted/06_龙族IV_奥丁之渊/018_第十四章_亡命之徒无路可退.txt",
+          "chars": 14957,
+          "epub_src": "OEBPS/text00141.html"
+        },
+        {
+          "seq": 19,
+          "title": "第十五章　王从天降愤怒狰狞",
+          "path": "extracted/06_龙族IV_奥丁之渊/019_第十五章_王从天降愤怒狰狞.txt",
+          "chars": 15242,
+          "epub_src": "OEBPS/text00142.html"
+        },
+        {
+          "seq": 20,
+          "title": "尾声",
+          "path": "extracted/06_龙族IV_奥丁之渊/020_尾声.txt",
+          "chars": 1099,
+          "epub_src": "OEBPS/text00143.html"
+        }
+      ]
+    },
+    "07_龙族V_悼亡者的归来": {
+      "source_epub": "龙族V_悼亡者的归来 -- 江南 -- 2023 -- a6d61b5da660daab115fcb4b682ff96e -- Anna’s Archive.epub",
+      "total_chars": 746810,
+      "file_count": 237,
+      "chapters": [
+        {
+          "seq": 1,
+          "title": "封面",
+          "path": "extracted/07_龙族V_悼亡者的归来/001_封面.txt",
+          "chars": 14,
+          "epub_src": "OEBPS/Text/cover.html"
+        },
+        {
+          "seq": 2,
+          "title": "内容简介",
+          "path": "extracted/07_龙族V_悼亡者的归来/002_内容简介.txt",
+          "chars": 134,
+          "epub_src": "OEBPS/Text/intro.html"
+        },
+        {
+          "seq": 3,
+          "title": "第1章",
+          "path": "extracted/07_龙族V_悼亡者的归来/003_第1章.txt",
+          "chars": 31,
+          "epub_src": "OEBPS/Text/chapter_0.html"
+        },
+        {
+          "seq": 4,
+          "title": "第2章 全民公敌",
+          "path": "extracted/07_龙族V_悼亡者的归来/004_第2章_全民公敌.txt",
+          "chars": 2973,
+          "epub_src": "OEBPS/Text/chapter_1.html"
+        },
+        {
+          "seq": 5,
+          "title": "第3章 全民公敌",
+          "path": "extracted/07_龙族V_悼亡者的归来/005_第3章_全民公敌.txt",
+          "chars": 2948,
+          "epub_src": "OEBPS/Text/chapter_2.html"
+        },
+        {
+          "seq": 6,
+          "title": "第4章 全民公敌",
+          "path": "extracted/07_龙族V_悼亡者的归来/006_第4章_全民公敌.txt",
+          "chars": 2898,
+          "epub_src": "OEBPS/Text/chapter_3.html"
+        },
+        {
+          "seq": 7,
+          "title": "第5章 全民公敌",
+          "path": "extracted/07_龙族V_悼亡者的归来/007_第5章_全民公敌.txt",
+          "chars": 2982,
+          "epub_src": "OEBPS/Text/chapter_4.html"
+        },
+        {
+          "seq": 8,
+          "title": "第6章 全民公敌",
+          "path": "extracted/07_龙族V_悼亡者的归来/008_第6章_全民公敌.txt",
+          "chars": 2957,
+          "epub_src": "OEBPS/Text/chapter_5.html"
+        },
+        {
+          "seq": 9,
+          "title": "第7章 全民公敌",
+          "path": "extracted/07_龙族V_悼亡者的归来/009_第7章_全民公敌.txt",
+          "chars": 3186,
+          "epub_src": "OEBPS/Text/chapter_6.html"
+        },
+        {
+          "seq": 10,
+          "title": "第8章 全民公敌",
+          "path": "extracted/07_龙族V_悼亡者的归来/010_第8章_全民公敌.txt",
+          "chars": 2816,
+          "epub_src": "OEBPS/Text/chapter_7.html"
+        },
+        {
+          "seq": 11,
+          "title": "第9章 全民公敌",
+          "path": "extracted/07_龙族V_悼亡者的归来/011_第9章_全民公敌.txt",
+          "chars": 3024,
+          "epub_src": "OEBPS/Text/chapter_8.html"
+        },
+        {
+          "seq": 12,
+          "title": "第10章 全民公敌",
+          "path": "extracted/07_龙族V_悼亡者的归来/012_第10章_全民公敌.txt",
+          "chars": 2859,
+          "epub_src": "OEBPS/Text/chapter_9.html"
+        },
+        {
+          "seq": 13,
+          "title": "第11章 全民公敌",
+          "path": "extracted/07_龙族V_悼亡者的归来/013_第11章_全民公敌.txt",
+          "chars": 2771,
+          "epub_src": "OEBPS/Text/chapter_10.html"
+        },
+        {
+          "seq": 14,
+          "title": "第12章 全民公敌",
+          "path": "extracted/07_龙族V_悼亡者的归来/014_第12章_全民公敌.txt",
+          "chars": 2904,
+          "epub_src": "OEBPS/Text/chapter_11.html"
+        },
+        {
+          "seq": 15,
+          "title": "第13章 全民公敌",
+          "path": "extracted/07_龙族V_悼亡者的归来/015_第13章_全民公敌.txt",
+          "chars": 2876,
+          "epub_src": "OEBPS/Text/chapter_12.html"
+        },
+        {
+          "seq": 16,
+          "title": "第14章 全民公敌",
+          "path": "extracted/07_龙族V_悼亡者的归来/016_第14章_全民公敌.txt",
+          "chars": 2326,
+          "epub_src": "OEBPS/Text/chapter_13.html"
+        },
+        {
+          "seq": 17,
+          "title": "第15章 全民公敌",
+          "path": "extracted/07_龙族V_悼亡者的归来/017_第15章_全民公敌.txt",
+          "chars": 2557,
+          "epub_src": "OEBPS/Text/chapter_14.html"
+        },
+        {
+          "seq": 18,
+          "title": "第16章 全民公敌",
+          "path": "extracted/07_龙族V_悼亡者的归来/018_第16章_全民公敌.txt",
+          "chars": 2942,
+          "epub_src": "OEBPS/Text/chapter_15.html"
+        },
+        {
+          "seq": 19,
+          "title": "第17章 全民公敌",
+          "path": "extracted/07_龙族V_悼亡者的归来/019_第17章_全民公敌.txt",
+          "chars": 1653,
+          "epub_src": "OEBPS/Text/chapter_16.html"
+        },
+        {
+          "seq": 20,
+          "title": "第18章 全民公敌",
+          "path": "extracted/07_龙族V_悼亡者的归来/020_第18章_全民公敌.txt",
+          "chars": 1724,
+          "epub_src": "OEBPS/Text/chapter_17.html"
+        },
+        {
+          "seq": 21,
+          "title": "第19章 故人",
+          "path": "extracted/07_龙族V_悼亡者的归来/021_第19章_故人.txt",
+          "chars": 2951,
+          "epub_src": "OEBPS/Text/chapter_18.html"
+        },
+        {
+          "seq": 22,
+          "title": "第20章 故人",
+          "path": "extracted/07_龙族V_悼亡者的归来/022_第20章_故人.txt",
+          "chars": 2998,
+          "epub_src": "OEBPS/Text/chapter_19.html"
+        },
+        {
+          "seq": 23,
+          "title": "第21章 故人",
+          "path": "extracted/07_龙族V_悼亡者的归来/023_第21章_故人.txt",
+          "chars": 2986,
+          "epub_src": "OEBPS/Text/chapter_20.html"
+        },
+        {
+          "seq": 24,
+          "title": "第22章 故人",
+          "path": "extracted/07_龙族V_悼亡者的归来/024_第22章_故人.txt",
+          "chars": 2995,
+          "epub_src": "OEBPS/Text/chapter_21.html"
+        },
+        {
+          "seq": 25,
+          "title": "第23章 故人",
+          "path": "extracted/07_龙族V_悼亡者的归来/025_第23章_故人.txt",
+          "chars": 2940,
+          "epub_src": "OEBPS/Text/chapter_22.html"
+        },
+        {
+          "seq": 26,
+          "title": "第24章 故人",
+          "path": "extracted/07_龙族V_悼亡者的归来/026_第24章_故人.txt",
+          "chars": 3060,
+          "epub_src": "OEBPS/Text/chapter_23.html"
+        },
+        {
+          "seq": 27,
+          "title": "第25章 故人",
+          "path": "extracted/07_龙族V_悼亡者的归来/027_第25章_故人.txt",
+          "chars": 2909,
+          "epub_src": "OEBPS/Text/chapter_24.html"
+        },
+        {
+          "seq": 28,
+          "title": "第26章 故人",
+          "path": "extracted/07_龙族V_悼亡者的归来/028_第26章_故人.txt",
+          "chars": 3472,
+          "epub_src": "OEBPS/Text/chapter_25.html"
+        },
+        {
+          "seq": 29,
+          "title": "第27章 故人",
+          "path": "extracted/07_龙族V_悼亡者的归来/029_第27章_故人.txt",
+          "chars": 3059,
+          "epub_src": "OEBPS/Text/chapter_26.html"
+        },
+        {
+          "seq": 30,
+          "title": "第28章 故人",
+          "path": "extracted/07_龙族V_悼亡者的归来/030_第28章_故人.txt",
+          "chars": 1352,
+          "epub_src": "OEBPS/Text/chapter_27.html"
+        },
+        {
+          "seq": 31,
+          "title": "第29章 鲸歌",
+          "path": "extracted/07_龙族V_悼亡者的归来/031_第29章_鲸歌.txt",
+          "chars": 2332,
+          "epub_src": "OEBPS/Text/chapter_28.html"
+        },
+        {
+          "seq": 32,
+          "title": "第30章 鲸歌",
+          "path": "extracted/07_龙族V_悼亡者的归来/032_第30章_鲸歌.txt",
+          "chars": 3036,
+          "epub_src": "OEBPS/Text/chapter_29.html"
+        },
+        {
+          "seq": 33,
+          "title": "第31章 鲸歌",
+          "path": "extracted/07_龙族V_悼亡者的归来/033_第31章_鲸歌.txt",
+          "chars": 3799,
+          "epub_src": "OEBPS/Text/chapter_30.html"
+        },
+        {
+          "seq": 34,
+          "title": "第32章 鲸歌",
+          "path": "extracted/07_龙族V_悼亡者的归来/034_第32章_鲸歌.txt",
+          "chars": 3449,
+          "epub_src": "OEBPS/Text/chapter_31.html"
+        },
+        {
+          "seq": 35,
+          "title": "第33章 鲸歌",
+          "path": "extracted/07_龙族V_悼亡者的归来/035_第33章_鲸歌.txt",
+          "chars": 2750,
+          "epub_src": "OEBPS/Text/chapter_32.html"
+        },
+        {
+          "seq": 36,
+          "title": "第34章 鲸歌（6）",
+          "path": "extracted/07_龙族V_悼亡者的归来/036_第34章_鲸歌（6）.txt",
+          "chars": 3309,
+          "epub_src": "OEBPS/Text/chapter_33.html"
+        },
+        {
+          "seq": 37,
+          "title": "第35章 鲸歌",
+          "path": "extracted/07_龙族V_悼亡者的归来/037_第35章_鲸歌.txt",
+          "chars": 3333,
+          "epub_src": "OEBPS/Text/chapter_34.html"
+        },
+        {
+          "seq": 38,
+          "title": "第36章 鲸歌",
+          "path": "extracted/07_龙族V_悼亡者的归来/038_第36章_鲸歌.txt",
+          "chars": 2585,
+          "epub_src": "OEBPS/Text/chapter_35.html"
+        },
+        {
+          "seq": 39,
+          "title": "第37章 鲸歌",
+          "path": "extracted/07_龙族V_悼亡者的归来/039_第37章_鲸歌.txt",
+          "chars": 2514,
+          "epub_src": "OEBPS/Text/chapter_36.html"
+        },
+        {
+          "seq": 40,
+          "title": "第38章 鲸歌",
+          "path": "extracted/07_龙族V_悼亡者的归来/040_第38章_鲸歌.txt",
+          "chars": 3016,
+          "epub_src": "OEBPS/Text/chapter_37.html"
+        },
+        {
+          "seq": 41,
+          "title": "第39章 鲸歌",
+          "path": "extracted/07_龙族V_悼亡者的归来/041_第39章_鲸歌.txt",
+          "chars": 3344,
+          "epub_src": "OEBPS/Text/chapter_38.html"
+        },
+        {
+          "seq": 42,
+          "title": "第40章 鲸歌",
+          "path": "extracted/07_龙族V_悼亡者的归来/042_第40章_鲸歌.txt",
+          "chars": 3278,
+          "epub_src": "OEBPS/Text/chapter_39.html"
+        },
+        {
+          "seq": 43,
+          "title": "第41章 鲸歌",
+          "path": "extracted/07_龙族V_悼亡者的归来/043_第41章_鲸歌.txt",
+          "chars": 3182,
+          "epub_src": "OEBPS/Text/chapter_40.html"
+        },
+        {
+          "seq": 44,
+          "title": "第42章 鲸歌",
+          "path": "extracted/07_龙族V_悼亡者的归来/044_第42章_鲸歌.txt",
+          "chars": 2954,
+          "epub_src": "OEBPS/Text/chapter_41.html"
+        },
+        {
+          "seq": 45,
+          "title": "第43章 鲸歌",
+          "path": "extracted/07_龙族V_悼亡者的归来/045_第43章_鲸歌.txt",
+          "chars": 3287,
+          "epub_src": "OEBPS/Text/chapter_42.html"
+        },
+        {
+          "seq": 46,
+          "title": "第44章 鲸歌",
+          "path": "extracted/07_龙族V_悼亡者的归来/046_第44章_鲸歌.txt",
+          "chars": 3258,
+          "epub_src": "OEBPS/Text/chapter_43.html"
+        },
+        {
+          "seq": 47,
+          "title": "第45章 鲸歌（17）",
+          "path": "extracted/07_龙族V_悼亡者的归来/047_第45章_鲸歌（17）.txt",
+          "chars": 2689,
+          "epub_src": "OEBPS/Text/chapter_44.html"
+        },
+        {
+          "seq": 48,
+          "title": "第46章 鲸歌",
+          "path": "extracted/07_龙族V_悼亡者的归来/048_第46章_鲸歌.txt",
+          "chars": 3529,
+          "epub_src": "OEBPS/Text/chapter_45.html"
+        },
+        {
+          "seq": 49,
+          "title": "第47章 鲸歌",
+          "path": "extracted/07_龙族V_悼亡者的归来/049_第47章_鲸歌.txt",
+          "chars": 3053,
+          "epub_src": "OEBPS/Text/chapter_46.html"
+        },
+        {
+          "seq": 50,
+          "title": "第48章 鲸歌",
+          "path": "extracted/07_龙族V_悼亡者的归来/050_第48章_鲸歌.txt",
+          "chars": 2961,
+          "epub_src": "OEBPS/Text/chapter_47.html"
+        },
+        {
+          "seq": 51,
+          "title": "第49章 鲸歌",
+          "path": "extracted/07_龙族V_悼亡者的归来/051_第49章_鲸歌.txt",
+          "chars": 1505,
+          "epub_src": "OEBPS/Text/chapter_48.html"
+        },
+        {
+          "seq": 52,
+          "title": "第50章 雷霆与守望者",
+          "path": "extracted/07_龙族V_悼亡者的归来/052_第50章_雷霆与守望者.txt",
+          "chars": 1365,
+          "epub_src": "OEBPS/Text/chapter_49.html"
+        },
+        {
+          "seq": 53,
+          "title": "第51章 雷霆与守望者",
+          "path": "extracted/07_龙族V_悼亡者的归来/053_第51章_雷霆与守望者.txt",
+          "chars": 2576,
+          "epub_src": "OEBPS/Text/chapter_50.html"
+        },
+        {
+          "seq": 54,
+          "title": "第52章 雷霆与守望者（3）",
+          "path": "extracted/07_龙族V_悼亡者的归来/054_第52章_雷霆与守望者（3）.txt",
+          "chars": 3109,
+          "epub_src": "OEBPS/Text/chapter_51.html"
+        },
+        {
+          "seq": 55,
+          "title": "第53章 雷霆与守望者",
+          "path": "extracted/07_龙族V_悼亡者的归来/055_第53章_雷霆与守望者.txt",
+          "chars": 3483,
+          "epub_src": "OEBPS/Text/chapter_52.html"
+        },
+        {
+          "seq": 56,
+          "title": "第54章 雷霆与守望者",
+          "path": "extracted/07_龙族V_悼亡者的归来/056_第54章_雷霆与守望者.txt",
+          "chars": 3462,
+          "epub_src": "OEBPS/Text/chapter_53.html"
+        },
+        {
+          "seq": 57,
+          "title": "第55章 雷霆与守望者",
+          "path": "extracted/07_龙族V_悼亡者的归来/057_第55章_雷霆与守望者.txt",
+          "chars": 3910,
+          "epub_src": "OEBPS/Text/chapter_54.html"
+        },
+        {
+          "seq": 58,
+          "title": "第56章 雷霆与守望者",
+          "path": "extracted/07_龙族V_悼亡者的归来/058_第56章_雷霆与守望者.txt",
+          "chars": 3733,
+          "epub_src": "OEBPS/Text/chapter_55.html"
+        },
+        {
+          "seq": 59,
+          "title": "第57章 雷霆与守望者",
+          "path": "extracted/07_龙族V_悼亡者的归来/059_第57章_雷霆与守望者.txt",
+          "chars": 3207,
+          "epub_src": "OEBPS/Text/chapter_56.html"
+        },
+        {
+          "seq": 60,
+          "title": "第58章 雷霆与守望者",
+          "path": "extracted/07_龙族V_悼亡者的归来/060_第58章_雷霆与守望者.txt",
+          "chars": 3483,
+          "epub_src": "OEBPS/Text/chapter_57.html"
+        },
+        {
+          "seq": 61,
+          "title": "第59章 雷霆与守望者",
+          "path": "extracted/07_龙族V_悼亡者的归来/061_第59章_雷霆与守望者.txt",
+          "chars": 4027,
+          "epub_src": "OEBPS/Text/chapter_58.html"
+        },
+        {
+          "seq": 62,
+          "title": "第60章 雷霆与守望者",
+          "path": "extracted/07_龙族V_悼亡者的归来/062_第60章_雷霆与守望者.txt",
+          "chars": 3227,
+          "epub_src": "OEBPS/Text/chapter_59.html"
+        },
+        {
+          "seq": 63,
+          "title": "第61章 雷霆与守望者",
+          "path": "extracted/07_龙族V_悼亡者的归来/063_第61章_雷霆与守望者.txt",
+          "chars": 3474,
+          "epub_src": "OEBPS/Text/chapter_60.html"
+        },
+        {
+          "seq": 64,
+          "title": "第62章 雷霆与守望者",
+          "path": "extracted/07_龙族V_悼亡者的归来/064_第62章_雷霆与守望者.txt",
+          "chars": 3553,
+          "epub_src": "OEBPS/Text/chapter_61.html"
+        },
+        {
+          "seq": 65,
+          "title": "第63章 雷霆与守望者",
+          "path": "extracted/07_龙族V_悼亡者的归来/065_第63章_雷霆与守望者.txt",
+          "chars": 3507,
+          "epub_src": "OEBPS/Text/chapter_62.html"
+        },
+        {
+          "seq": 66,
+          "title": "第64章 雷霆与守望者",
+          "path": "extracted/07_龙族V_悼亡者的归来/066_第64章_雷霆与守望者.txt",
+          "chars": 3037,
+          "epub_src": "OEBPS/Text/chapter_63.html"
+        },
+        {
+          "seq": 67,
+          "title": "第65章 雷霆与守望者",
+          "path": "extracted/07_龙族V_悼亡者的归来/067_第65章_雷霆与守望者.txt",
+          "chars": 4560,
+          "epub_src": "OEBPS/Text/chapter_64.html"
+        },
+        {
+          "seq": 68,
+          "title": "第66章 雷霆与守望者",
+          "path": "extracted/07_龙族V_悼亡者的归来/068_第66章_雷霆与守望者.txt",
+          "chars": 3257,
+          "epub_src": "OEBPS/Text/chapter_65.html"
+        },
+        {
+          "seq": 69,
+          "title": "第67章 雷霆与守望者",
+          "path": "extracted/07_龙族V_悼亡者的归来/069_第67章_雷霆与守望者.txt",
+          "chars": 3992,
+          "epub_src": "OEBPS/Text/chapter_66.html"
+        },
+        {
+          "seq": 70,
+          "title": "第68章 雷霆与守望者",
+          "path": "extracted/07_龙族V_悼亡者的归来/070_第68章_雷霆与守望者.txt",
+          "chars": 3489,
+          "epub_src": "OEBPS/Text/chapter_67.html"
+        },
+        {
+          "seq": 71,
+          "title": "第69章 雷霆与守望者",
+          "path": "extracted/07_龙族V_悼亡者的归来/071_第69章_雷霆与守望者.txt",
+          "chars": 3913,
+          "epub_src": "OEBPS/Text/chapter_68.html"
+        },
+        {
+          "seq": 72,
+          "title": "第70章 雷霆与守望者",
+          "path": "extracted/07_龙族V_悼亡者的归来/072_第70章_雷霆与守望者.txt",
+          "chars": 3483,
+          "epub_src": "OEBPS/Text/chapter_69.html"
+        },
+        {
+          "seq": 73,
+          "title": "第71章 雷霆与守望者",
+          "path": "extracted/07_龙族V_悼亡者的归来/073_第71章_雷霆与守望者.txt",
+          "chars": 2487,
+          "epub_src": "OEBPS/Text/chapter_70.html"
+        },
+        {
+          "seq": 74,
+          "title": "第72章 雷霆与守望者",
+          "path": "extracted/07_龙族V_悼亡者的归来/074_第72章_雷霆与守望者.txt",
+          "chars": 2177,
+          "epub_src": "OEBPS/Text/chapter_71.html"
+        },
+        {
+          "seq": 75,
+          "title": "第73章 雷霆与守望者",
+          "path": "extracted/07_龙族V_悼亡者的归来/075_第73章_雷霆与守望者.txt",
+          "chars": 3857,
+          "epub_src": "OEBPS/Text/chapter_72.html"
+        },
+        {
+          "seq": 76,
+          "title": "第74章 雷霆与守望者",
+          "path": "extracted/07_龙族V_悼亡者的归来/076_第74章_雷霆与守望者.txt",
+          "chars": 3030,
+          "epub_src": "OEBPS/Text/chapter_73.html"
+        },
+        {
+          "seq": 77,
+          "title": "第75章 雷霆与守望者",
+          "path": "extracted/07_龙族V_悼亡者的归来/077_第75章_雷霆与守望者.txt",
+          "chars": 3445,
+          "epub_src": "OEBPS/Text/chapter_74.html"
+        },
+        {
+          "seq": 78,
+          "title": "第76章 雷霆与守望者（27）",
+          "path": "extracted/07_龙族V_悼亡者的归来/078_第76章_雷霆与守望者（27）.txt",
+          "chars": 2875,
+          "epub_src": "OEBPS/Text/chapter_75.html"
+        },
+        {
+          "seq": 79,
+          "title": "第77章 雷霆与守望者",
+          "path": "extracted/07_龙族V_悼亡者的归来/079_第77章_雷霆与守望者.txt",
+          "chars": 3021,
+          "epub_src": "OEBPS/Text/chapter_76.html"
+        },
+        {
+          "seq": 80,
+          "title": "第78章 雷霆与守望者",
+          "path": "extracted/07_龙族V_悼亡者的归来/080_第78章_雷霆与守望者.txt",
+          "chars": 3332,
+          "epub_src": "OEBPS/Text/chapter_77.html"
+        },
+        {
+          "seq": 81,
+          "title": "第79章 雷霆与守望者",
+          "path": "extracted/07_龙族V_悼亡者的归来/081_第79章_雷霆与守望者.txt",
+          "chars": 3114,
+          "epub_src": "OEBPS/Text/chapter_78.html"
+        },
+        {
+          "seq": 82,
+          "title": "第80章 雷霆与守望者",
+          "path": "extracted/07_龙族V_悼亡者的归来/082_第80章_雷霆与守望者.txt",
+          "chars": 3000,
+          "epub_src": "OEBPS/Text/chapter_79.html"
+        },
+        {
+          "seq": 83,
+          "title": "第81章 雷霆与守望者",
+          "path": "extracted/07_龙族V_悼亡者的归来/083_第81章_雷霆与守望者.txt",
+          "chars": 3573,
+          "epub_src": "OEBPS/Text/chapter_80.html"
+        },
+        {
+          "seq": 84,
+          "title": "第82章 雷霆与守望者（33）",
+          "path": "extracted/07_龙族V_悼亡者的归来/084_第82章_雷霆与守望者（33）.txt",
+          "chars": 3101,
+          "epub_src": "OEBPS/Text/chapter_81.html"
+        },
+        {
+          "seq": 85,
+          "title": "第83章 雷霆与守望者",
+          "path": "extracted/07_龙族V_悼亡者的归来/085_第83章_雷霆与守望者.txt",
+          "chars": 3161,
+          "epub_src": "OEBPS/Text/chapter_82.html"
+        },
+        {
+          "seq": 86,
+          "title": "第84章 雷霆与守望者",
+          "path": "extracted/07_龙族V_悼亡者的归来/086_第84章_雷霆与守望者.txt",
+          "chars": 3162,
+          "epub_src": "OEBPS/Text/chapter_83.html"
+        },
+        {
+          "seq": 87,
+          "title": "第85章 雷霆与守望者（36）",
+          "path": "extracted/07_龙族V_悼亡者的归来/087_第85章_雷霆与守望者（36）.txt",
+          "chars": 1749,
+          "epub_src": "OEBPS/Text/chapter_84.html"
+        },
+        {
+          "seq": 88,
+          "title": "第86章 利维坦之歌",
+          "path": "extracted/07_龙族V_悼亡者的归来/088_第86章_利维坦之歌.txt",
+          "chars": 2594,
+          "epub_src": "OEBPS/Text/chapter_85.html"
+        },
+        {
+          "seq": 89,
+          "title": "第87章 利维坦之歌（2）",
+          "path": "extracted/07_龙族V_悼亡者的归来/089_第87章_利维坦之歌（2）.txt",
+          "chars": 3326,
+          "epub_src": "OEBPS/Text/chapter_86.html"
+        },
+        {
+          "seq": 90,
+          "title": "第88章 利维坦之歌（3）",
+          "path": "extracted/07_龙族V_悼亡者的归来/090_第88章_利维坦之歌（3）.txt",
+          "chars": 3806,
+          "epub_src": "OEBPS/Text/chapter_87.html"
+        },
+        {
+          "seq": 91,
+          "title": "第89章 利维坦之歌（4）",
+          "path": "extracted/07_龙族V_悼亡者的归来/091_第89章_利维坦之歌（4）.txt",
+          "chars": 3242,
+          "epub_src": "OEBPS/Text/chapter_88.html"
+        },
+        {
+          "seq": 92,
+          "title": "第90章 利维坦之歌（5）",
+          "path": "extracted/07_龙族V_悼亡者的归来/092_第90章_利维坦之歌（5）.txt",
+          "chars": 4068,
+          "epub_src": "OEBPS/Text/chapter_89.html"
+        },
+        {
+          "seq": 93,
+          "title": "第91章 利维坦之歌（6）",
+          "path": "extracted/07_龙族V_悼亡者的归来/093_第91章_利维坦之歌（6）.txt",
+          "chars": 3313,
+          "epub_src": "OEBPS/Text/chapter_90.html"
+        },
+        {
+          "seq": 94,
+          "title": "第92章 利维坦之歌（7）",
+          "path": "extracted/07_龙族V_悼亡者的归来/094_第92章_利维坦之歌（7）.txt",
+          "chars": 3206,
+          "epub_src": "OEBPS/Text/chapter_91.html"
+        },
+        {
+          "seq": 95,
+          "title": "第93章 利维坦之歌（8）",
+          "path": "extracted/07_龙族V_悼亡者的归来/095_第93章_利维坦之歌（8）.txt",
+          "chars": 3704,
+          "epub_src": "OEBPS/Text/chapter_92.html"
+        },
+        {
+          "seq": 96,
+          "title": "第94章 利维坦之歌（9）",
+          "path": "extracted/07_龙族V_悼亡者的归来/096_第94章_利维坦之歌（9）.txt",
+          "chars": 4331,
+          "epub_src": "OEBPS/Text/chapter_93.html"
+        },
+        {
+          "seq": 97,
+          "title": "第95章 利维坦之歌（10）",
+          "path": "extracted/07_龙族V_悼亡者的归来/097_第95章_利维坦之歌（10）.txt",
+          "chars": 3352,
+          "epub_src": "OEBPS/Text/chapter_94.html"
+        },
+        {
+          "seq": 98,
+          "title": "第96章 利维坦之歌",
+          "path": "extracted/07_龙族V_悼亡者的归来/098_第96章_利维坦之歌.txt",
+          "chars": 4743,
+          "epub_src": "OEBPS/Text/chapter_95.html"
+        },
+        {
+          "seq": 99,
+          "title": "第97章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/099_第97章_但为君故.txt",
+          "chars": 1969,
+          "epub_src": "OEBPS/Text/chapter_96.html"
+        },
+        {
+          "seq": 100,
+          "title": "第98章 但为君故（2）",
+          "path": "extracted/07_龙族V_悼亡者的归来/100_第98章_但为君故（2）.txt",
+          "chars": 2932,
+          "epub_src": "OEBPS/Text/chapter_97.html"
+        },
+        {
+          "seq": 101,
+          "title": "第99章 但为君故（3）",
+          "path": "extracted/07_龙族V_悼亡者的归来/101_第99章_但为君故（3）.txt",
+          "chars": 3599,
+          "epub_src": "OEBPS/Text/chapter_98.html"
+        },
+        {
+          "seq": 102,
+          "title": "第100章 但为君故（4）",
+          "path": "extracted/07_龙族V_悼亡者的归来/102_第100章_但为君故（4）.txt",
+          "chars": 2183,
+          "epub_src": "OEBPS/Text/chapter_99.html"
+        },
+        {
+          "seq": 103,
+          "title": "第101章 但为君故（5）",
+          "path": "extracted/07_龙族V_悼亡者的归来/103_第101章_但为君故（5）.txt",
+          "chars": 3720,
+          "epub_src": "OEBPS/Text/chapter_100.html"
+        },
+        {
+          "seq": 104,
+          "title": "第102章 但为君故（6）",
+          "path": "extracted/07_龙族V_悼亡者的归来/104_第102章_但为君故（6）.txt",
+          "chars": 3208,
+          "epub_src": "OEBPS/Text/chapter_101.html"
+        },
+        {
+          "seq": 105,
+          "title": "第103章 但为君故（7）",
+          "path": "extracted/07_龙族V_悼亡者的归来/105_第103章_但为君故（7）.txt",
+          "chars": 3206,
+          "epub_src": "OEBPS/Text/chapter_102.html"
+        },
+        {
+          "seq": 106,
+          "title": "第104章 但为君故（8）",
+          "path": "extracted/07_龙族V_悼亡者的归来/106_第104章_但为君故（8）.txt",
+          "chars": 3314,
+          "epub_src": "OEBPS/Text/chapter_103.html"
+        },
+        {
+          "seq": 107,
+          "title": "第105章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/107_第105章_但为君故.txt",
+          "chars": 3044,
+          "epub_src": "OEBPS/Text/chapter_104.html"
+        },
+        {
+          "seq": 108,
+          "title": "第106章 但为君故（10）",
+          "path": "extracted/07_龙族V_悼亡者的归来/108_第106章_但为君故（10）.txt",
+          "chars": 3557,
+          "epub_src": "OEBPS/Text/chapter_105.html"
+        },
+        {
+          "seq": 109,
+          "title": "第107章 但为君故（11）",
+          "path": "extracted/07_龙族V_悼亡者的归来/109_第107章_但为君故（11）.txt",
+          "chars": 3139,
+          "epub_src": "OEBPS/Text/chapter_106.html"
+        },
+        {
+          "seq": 110,
+          "title": "第108章 但为君故（12）",
+          "path": "extracted/07_龙族V_悼亡者的归来/110_第108章_但为君故（12）.txt",
+          "chars": 3065,
+          "epub_src": "OEBPS/Text/chapter_107.html"
+        },
+        {
+          "seq": 111,
+          "title": "第109章 但为君故（13）",
+          "path": "extracted/07_龙族V_悼亡者的归来/111_第109章_但为君故（13）.txt",
+          "chars": 3363,
+          "epub_src": "OEBPS/Text/chapter_108.html"
+        },
+        {
+          "seq": 112,
+          "title": "第110章 但为君故（14）",
+          "path": "extracted/07_龙族V_悼亡者的归来/112_第110章_但为君故（14）.txt",
+          "chars": 3642,
+          "epub_src": "OEBPS/Text/chapter_109.html"
+        },
+        {
+          "seq": 113,
+          "title": "第111章 但为君故（15）",
+          "path": "extracted/07_龙族V_悼亡者的归来/113_第111章_但为君故（15）.txt",
+          "chars": 3223,
+          "epub_src": "OEBPS/Text/chapter_110.html"
+        },
+        {
+          "seq": 114,
+          "title": "第112章 但为君故（16）",
+          "path": "extracted/07_龙族V_悼亡者的归来/114_第112章_但为君故（16）.txt",
+          "chars": 4015,
+          "epub_src": "OEBPS/Text/chapter_111.html"
+        },
+        {
+          "seq": 115,
+          "title": "第113章 但为君故（17）",
+          "path": "extracted/07_龙族V_悼亡者的归来/115_第113章_但为君故（17）.txt",
+          "chars": 3109,
+          "epub_src": "OEBPS/Text/chapter_112.html"
+        },
+        {
+          "seq": 116,
+          "title": "第114章 但为君故（18）",
+          "path": "extracted/07_龙族V_悼亡者的归来/116_第114章_但为君故（18）.txt",
+          "chars": 3243,
+          "epub_src": "OEBPS/Text/chapter_113.html"
+        },
+        {
+          "seq": 117,
+          "title": "第115章 但为君故（19）",
+          "path": "extracted/07_龙族V_悼亡者的归来/117_第115章_但为君故（19）.txt",
+          "chars": 3084,
+          "epub_src": "OEBPS/Text/chapter_114.html"
+        },
+        {
+          "seq": 118,
+          "title": "第116章 但为君故（20）",
+          "path": "extracted/07_龙族V_悼亡者的归来/118_第116章_但为君故（20）.txt",
+          "chars": 3599,
+          "epub_src": "OEBPS/Text/chapter_115.html"
+        },
+        {
+          "seq": 119,
+          "title": "第117章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/119_第117章_但为君故.txt",
+          "chars": 3591,
+          "epub_src": "OEBPS/Text/chapter_116.html"
+        },
+        {
+          "seq": 120,
+          "title": "第118章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/120_第118章_但为君故.txt",
+          "chars": 3116,
+          "epub_src": "OEBPS/Text/chapter_117.html"
+        },
+        {
+          "seq": 121,
+          "title": "第119章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/121_第119章_但为君故.txt",
+          "chars": 3175,
+          "epub_src": "OEBPS/Text/chapter_118.html"
+        },
+        {
+          "seq": 122,
+          "title": "第120章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/122_第120章_但为君故.txt",
+          "chars": 3311,
+          "epub_src": "OEBPS/Text/chapter_119.html"
+        },
+        {
+          "seq": 123,
+          "title": "第121章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/123_第121章_但为君故.txt",
+          "chars": 3113,
+          "epub_src": "OEBPS/Text/chapter_120.html"
+        },
+        {
+          "seq": 124,
+          "title": "第122章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/124_第122章_但为君故.txt",
+          "chars": 3209,
+          "epub_src": "OEBPS/Text/chapter_121.html"
+        },
+        {
+          "seq": 125,
+          "title": "第123章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/125_第123章_但为君故.txt",
+          "chars": 3119,
+          "epub_src": "OEBPS/Text/chapter_122.html"
+        },
+        {
+          "seq": 126,
+          "title": "第124章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/126_第124章_但为君故.txt",
+          "chars": 3199,
+          "epub_src": "OEBPS/Text/chapter_123.html"
+        },
+        {
+          "seq": 127,
+          "title": "第125章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/127_第125章_但为君故.txt",
+          "chars": 3153,
+          "epub_src": "OEBPS/Text/chapter_124.html"
+        },
+        {
+          "seq": 128,
+          "title": "第126章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/128_第126章_但为君故.txt",
+          "chars": 3104,
+          "epub_src": "OEBPS/Text/chapter_125.html"
+        },
+        {
+          "seq": 129,
+          "title": "第127章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/129_第127章_但为君故.txt",
+          "chars": 3118,
+          "epub_src": "OEBPS/Text/chapter_126.html"
+        },
+        {
+          "seq": 130,
+          "title": "第128章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/130_第128章_但为君故.txt",
+          "chars": 3168,
+          "epub_src": "OEBPS/Text/chapter_127.html"
+        },
+        {
+          "seq": 131,
+          "title": "第129章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/131_第129章_但为君故.txt",
+          "chars": 3402,
+          "epub_src": "OEBPS/Text/chapter_128.html"
+        },
+        {
+          "seq": 132,
+          "title": "第130章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/132_第130章_但为君故.txt",
+          "chars": 3525,
+          "epub_src": "OEBPS/Text/chapter_129.html"
+        },
+        {
+          "seq": 133,
+          "title": "第131章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/133_第131章_但为君故.txt",
+          "chars": 3333,
+          "epub_src": "OEBPS/Text/chapter_130.html"
+        },
+        {
+          "seq": 134,
+          "title": "第132章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/134_第132章_但为君故.txt",
+          "chars": 2596,
+          "epub_src": "OEBPS/Text/chapter_131.html"
+        },
+        {
+          "seq": 135,
+          "title": "第133章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/135_第133章_但为君故.txt",
+          "chars": 2010,
+          "epub_src": "OEBPS/Text/chapter_132.html"
+        },
+        {
+          "seq": 136,
+          "title": "第134章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/136_第134章_但为君故.txt",
+          "chars": 3310,
+          "epub_src": "OEBPS/Text/chapter_133.html"
+        },
+        {
+          "seq": 137,
+          "title": "第135章 但为君故（39）",
+          "path": "extracted/07_龙族V_悼亡者的归来/137_第135章_但为君故（39）.txt",
+          "chars": 3110,
+          "epub_src": "OEBPS/Text/chapter_134.html"
+        },
+        {
+          "seq": 138,
+          "title": "第136章 但为君故（40）",
+          "path": "extracted/07_龙族V_悼亡者的归来/138_第136章_但为君故（40）.txt",
+          "chars": 3261,
+          "epub_src": "OEBPS/Text/chapter_135.html"
+        },
+        {
+          "seq": 139,
+          "title": "第137章 但为君故（41）",
+          "path": "extracted/07_龙族V_悼亡者的归来/139_第137章_但为君故（41）.txt",
+          "chars": 3470,
+          "epub_src": "OEBPS/Text/chapter_136.html"
+        },
+        {
+          "seq": 140,
+          "title": "第138章 但为君故（42）",
+          "path": "extracted/07_龙族V_悼亡者的归来/140_第138章_但为君故（42）.txt",
+          "chars": 3148,
+          "epub_src": "OEBPS/Text/chapter_137.html"
+        },
+        {
+          "seq": 141,
+          "title": "第139章 但为君故（43）",
+          "path": "extracted/07_龙族V_悼亡者的归来/141_第139章_但为君故（43）.txt",
+          "chars": 3228,
+          "epub_src": "OEBPS/Text/chapter_138.html"
+        },
+        {
+          "seq": 142,
+          "title": "第140章 但为君故（44）",
+          "path": "extracted/07_龙族V_悼亡者的归来/142_第140章_但为君故（44）.txt",
+          "chars": 3144,
+          "epub_src": "OEBPS/Text/chapter_139.html"
+        },
+        {
+          "seq": 143,
+          "title": "第141章 但为君故（45）",
+          "path": "extracted/07_龙族V_悼亡者的归来/143_第141章_但为君故（45）.txt",
+          "chars": 3441,
+          "epub_src": "OEBPS/Text/chapter_140.html"
+        },
+        {
+          "seq": 144,
+          "title": "第142章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/144_第142章_但为君故.txt",
+          "chars": 3262,
+          "epub_src": "OEBPS/Text/chapter_141.html"
+        },
+        {
+          "seq": 145,
+          "title": "第143章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/145_第143章_但为君故.txt",
+          "chars": 3090,
+          "epub_src": "OEBPS/Text/chapter_142.html"
+        },
+        {
+          "seq": 146,
+          "title": "第144章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/146_第144章_但为君故.txt",
+          "chars": 3269,
+          "epub_src": "OEBPS/Text/chapter_143.html"
+        },
+        {
+          "seq": 147,
+          "title": "第145章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/147_第145章_但为君故.txt",
+          "chars": 3093,
+          "epub_src": "OEBPS/Text/chapter_144.html"
+        },
+        {
+          "seq": 148,
+          "title": "第146章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/148_第146章_但为君故.txt",
+          "chars": 3494,
+          "epub_src": "OEBPS/Text/chapter_145.html"
+        },
+        {
+          "seq": 149,
+          "title": "第147章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/149_第147章_但为君故.txt",
+          "chars": 3042,
+          "epub_src": "OEBPS/Text/chapter_146.html"
+        },
+        {
+          "seq": 150,
+          "title": "第148章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/150_第148章_但为君故.txt",
+          "chars": 3479,
+          "epub_src": "OEBPS/Text/chapter_147.html"
+        },
+        {
+          "seq": 151,
+          "title": "第149章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/151_第149章_但为君故.txt",
+          "chars": 2762,
+          "epub_src": "OEBPS/Text/chapter_148.html"
+        },
+        {
+          "seq": 152,
+          "title": "第150章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/152_第150章_但为君故.txt",
+          "chars": 3139,
+          "epub_src": "OEBPS/Text/chapter_149.html"
+        },
+        {
+          "seq": 153,
+          "title": "第151章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/153_第151章_但为君故.txt",
+          "chars": 3313,
+          "epub_src": "OEBPS/Text/chapter_150.html"
+        },
+        {
+          "seq": 154,
+          "title": "第152章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/154_第152章_但为君故.txt",
+          "chars": 3509,
+          "epub_src": "OEBPS/Text/chapter_151.html"
+        },
+        {
+          "seq": 155,
+          "title": "第153章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/155_第153章_但为君故.txt",
+          "chars": 3087,
+          "epub_src": "OEBPS/Text/chapter_152.html"
+        },
+        {
+          "seq": 156,
+          "title": "第154章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/156_第154章_但为君故.txt",
+          "chars": 3173,
+          "epub_src": "OEBPS/Text/chapter_153.html"
+        },
+        {
+          "seq": 157,
+          "title": "第155章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/157_第155章_但为君故.txt",
+          "chars": 3314,
+          "epub_src": "OEBPS/Text/chapter_154.html"
+        },
+        {
+          "seq": 158,
+          "title": "第156章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/158_第156章_但为君故.txt",
+          "chars": 3071,
+          "epub_src": "OEBPS/Text/chapter_155.html"
+        },
+        {
+          "seq": 159,
+          "title": "第157章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/159_第157章_但为君故.txt",
+          "chars": 3155,
+          "epub_src": "OEBPS/Text/chapter_156.html"
+        },
+        {
+          "seq": 160,
+          "title": "第158章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/160_第158章_但为君故.txt",
+          "chars": 3045,
+          "epub_src": "OEBPS/Text/chapter_157.html"
+        },
+        {
+          "seq": 161,
+          "title": "第159章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/161_第159章_但为君故.txt",
+          "chars": 3490,
+          "epub_src": "OEBPS/Text/chapter_158.html"
+        },
+        {
+          "seq": 162,
+          "title": "第160章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/162_第160章_但为君故.txt",
+          "chars": 3434,
+          "epub_src": "OEBPS/Text/chapter_159.html"
+        },
+        {
+          "seq": 163,
+          "title": "第161章 但为君故（65）",
+          "path": "extracted/07_龙族V_悼亡者的归来/163_第161章_但为君故（65）.txt",
+          "chars": 2955,
+          "epub_src": "OEBPS/Text/chapter_160.html"
+        },
+        {
+          "seq": 164,
+          "title": "第162章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/164_第162章_但为君故.txt",
+          "chars": 3008,
+          "epub_src": "OEBPS/Text/chapter_161.html"
+        },
+        {
+          "seq": 165,
+          "title": "第163章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/165_第163章_但为君故.txt",
+          "chars": 3511,
+          "epub_src": "OEBPS/Text/chapter_162.html"
+        },
+        {
+          "seq": 166,
+          "title": "第164章 但为君故（68）",
+          "path": "extracted/07_龙族V_悼亡者的归来/166_第164章_但为君故（68）.txt",
+          "chars": 2893,
+          "epub_src": "OEBPS/Text/chapter_163.html"
+        },
+        {
+          "seq": 167,
+          "title": "第165章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/167_第165章_但为君故.txt",
+          "chars": 2668,
+          "epub_src": "OEBPS/Text/chapter_164.html"
+        },
+        {
+          "seq": 168,
+          "title": "第166章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/168_第166章_但为君故.txt",
+          "chars": 2407,
+          "epub_src": "OEBPS/Text/chapter_165.html"
+        },
+        {
+          "seq": 169,
+          "title": "第167章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/169_第167章_但为君故.txt",
+          "chars": 3000,
+          "epub_src": "OEBPS/Text/chapter_166.html"
+        },
+        {
+          "seq": 170,
+          "title": "第168章 但为君故（72）",
+          "path": "extracted/07_龙族V_悼亡者的归来/170_第168章_但为君故（72）.txt",
+          "chars": 2847,
+          "epub_src": "OEBPS/Text/chapter_167.html"
+        },
+        {
+          "seq": 171,
+          "title": "第169章 但为君故（73）",
+          "path": "extracted/07_龙族V_悼亡者的归来/171_第169章_但为君故（73）.txt",
+          "chars": 2834,
+          "epub_src": "OEBPS/Text/chapter_168.html"
+        },
+        {
+          "seq": 172,
+          "title": "第170章 但为君故（74）",
+          "path": "extracted/07_龙族V_悼亡者的归来/172_第170章_但为君故（74）.txt",
+          "chars": 3338,
+          "epub_src": "OEBPS/Text/chapter_169.html"
+        },
+        {
+          "seq": 173,
+          "title": "第171章 但为君故（75）",
+          "path": "extracted/07_龙族V_悼亡者的归来/173_第171章_但为君故（75）.txt",
+          "chars": 3725,
+          "epub_src": "OEBPS/Text/chapter_170.html"
+        },
+        {
+          "seq": 174,
+          "title": "第172章 但为君故（76）",
+          "path": "extracted/07_龙族V_悼亡者的归来/174_第172章_但为君故（76）.txt",
+          "chars": 2935,
+          "epub_src": "OEBPS/Text/chapter_171.html"
+        },
+        {
+          "seq": 175,
+          "title": "第173章 但为君故（77）",
+          "path": "extracted/07_龙族V_悼亡者的归来/175_第173章_但为君故（77）.txt",
+          "chars": 3084,
+          "epub_src": "OEBPS/Text/chapter_172.html"
+        },
+        {
+          "seq": 176,
+          "title": "第174章 但为君故（78）",
+          "path": "extracted/07_龙族V_悼亡者的归来/176_第174章_但为君故（78）.txt",
+          "chars": 3157,
+          "epub_src": "OEBPS/Text/chapter_173.html"
+        },
+        {
+          "seq": 177,
+          "title": "第175章 但为君故（79）",
+          "path": "extracted/07_龙族V_悼亡者的归来/177_第175章_但为君故（79）.txt",
+          "chars": 3094,
+          "epub_src": "OEBPS/Text/chapter_174.html"
+        },
+        {
+          "seq": 178,
+          "title": "第176章 但为君故（80）",
+          "path": "extracted/07_龙族V_悼亡者的归来/178_第176章_但为君故（80）.txt",
+          "chars": 2850,
+          "epub_src": "OEBPS/Text/chapter_175.html"
+        },
+        {
+          "seq": 179,
+          "title": "第177章 但为君故（81）",
+          "path": "extracted/07_龙族V_悼亡者的归来/179_第177章_但为君故（81）.txt",
+          "chars": 3134,
+          "epub_src": "OEBPS/Text/chapter_176.html"
+        },
+        {
+          "seq": 180,
+          "title": "第178章 但为君故（82）",
+          "path": "extracted/07_龙族V_悼亡者的归来/180_第178章_但为君故（82）.txt",
+          "chars": 5678,
+          "epub_src": "OEBPS/Text/chapter_177.html"
+        },
+        {
+          "seq": 181,
+          "title": "第179章 但为君故（83）",
+          "path": "extracted/07_龙族V_悼亡者的归来/181_第179章_但为君故（83）.txt",
+          "chars": 3142,
+          "epub_src": "OEBPS/Text/chapter_178.html"
+        },
+        {
+          "seq": 182,
+          "title": "第180章 但为君故（84）",
+          "path": "extracted/07_龙族V_悼亡者的归来/182_第180章_但为君故（84）.txt",
+          "chars": 4354,
+          "epub_src": "OEBPS/Text/chapter_179.html"
+        },
+        {
+          "seq": 183,
+          "title": "第181章 但为君故（85）",
+          "path": "extracted/07_龙族V_悼亡者的归来/183_第181章_但为君故（85）.txt",
+          "chars": 3268,
+          "epub_src": "OEBPS/Text/chapter_180.html"
+        },
+        {
+          "seq": 184,
+          "title": "第182章 但为君故（86）",
+          "path": "extracted/07_龙族V_悼亡者的归来/184_第182章_但为君故（86）.txt",
+          "chars": 3188,
+          "epub_src": "OEBPS/Text/chapter_181.html"
+        },
+        {
+          "seq": 185,
+          "title": "第183章 但为君故（87）",
+          "path": "extracted/07_龙族V_悼亡者的归来/185_第183章_但为君故（87）.txt",
+          "chars": 3476,
+          "epub_src": "OEBPS/Text/chapter_182.html"
+        },
+        {
+          "seq": 186,
+          "title": "第184章 但为君故（88）",
+          "path": "extracted/07_龙族V_悼亡者的归来/186_第184章_但为君故（88）.txt",
+          "chars": 2741,
+          "epub_src": "OEBPS/Text/chapter_183.html"
+        },
+        {
+          "seq": 187,
+          "title": "第185章 但为君故（89）",
+          "path": "extracted/07_龙族V_悼亡者的归来/187_第185章_但为君故（89）.txt",
+          "chars": 3196,
+          "epub_src": "OEBPS/Text/chapter_184.html"
+        },
+        {
+          "seq": 188,
+          "title": "第186章 但为君故（90）",
+          "path": "extracted/07_龙族V_悼亡者的归来/188_第186章_但为君故（90）.txt",
+          "chars": 3034,
+          "epub_src": "OEBPS/Text/chapter_185.html"
+        },
+        {
+          "seq": 189,
+          "title": "第187章 但为君故（91）",
+          "path": "extracted/07_龙族V_悼亡者的归来/189_第187章_但为君故（91）.txt",
+          "chars": 3067,
+          "epub_src": "OEBPS/Text/chapter_186.html"
+        },
+        {
+          "seq": 190,
+          "title": "第188章 但为君故（92）",
+          "path": "extracted/07_龙族V_悼亡者的归来/190_第188章_但为君故（92）.txt",
+          "chars": 3168,
+          "epub_src": "OEBPS/Text/chapter_187.html"
+        },
+        {
+          "seq": 191,
+          "title": "第189章 但为君故（93）",
+          "path": "extracted/07_龙族V_悼亡者的归来/191_第189章_但为君故（93）.txt",
+          "chars": 3254,
+          "epub_src": "OEBPS/Text/chapter_188.html"
+        },
+        {
+          "seq": 192,
+          "title": "第190章 但为君故",
+          "path": "extracted/07_龙族V_悼亡者的归来/192_第190章_但为君故.txt",
+          "chars": 3381,
+          "epub_src": "OEBPS/Text/chapter_189.html"
+        },
+        {
+          "seq": 193,
+          "title": "第191章 但为君故（95）",
+          "path": "extracted/07_龙族V_悼亡者的归来/193_第191章_但为君故（95）.txt",
+          "chars": 3754,
+          "epub_src": "OEBPS/Text/chapter_190.html"
+        },
+        {
+          "seq": 194,
+          "title": "第192章 但为君故（96）",
+          "path": "extracted/07_龙族V_悼亡者的归来/194_第192章_但为君故（96）.txt",
+          "chars": 3425,
+          "epub_src": "OEBPS/Text/chapter_191.html"
+        },
+        {
+          "seq": 195,
+          "title": "第193章 但为君故（97）",
+          "path": "extracted/07_龙族V_悼亡者的归来/195_第193章_但为君故（97）.txt",
+          "chars": 4630,
+          "epub_src": "OEBPS/Text/chapter_192.html"
+        },
+        {
+          "seq": 196,
+          "title": "第194章 但为君故（98）",
+          "path": "extracted/07_龙族V_悼亡者的归来/196_第194章_但为君故（98）.txt",
+          "chars": 3224,
+          "epub_src": "OEBPS/Text/chapter_193.html"
+        },
+        {
+          "seq": 197,
+          "title": "第195章 但为君故（99）",
+          "path": "extracted/07_龙族V_悼亡者的归来/197_第195章_但为君故（99）.txt",
+          "chars": 3317,
+          "epub_src": "OEBPS/Text/chapter_194.html"
+        },
+        {
+          "seq": 198,
+          "title": "第196章 但为君故（100）",
+          "path": "extracted/07_龙族V_悼亡者的归来/198_第196章_但为君故（100）.txt",
+          "chars": 3577,
+          "epub_src": "OEBPS/Text/chapter_195.html"
+        },
+        {
+          "seq": 199,
+          "title": "第197章 但为君故（101）",
+          "path": "extracted/07_龙族V_悼亡者的归来/199_第197章_但为君故（101）.txt",
+          "chars": 3205,
+          "epub_src": "OEBPS/Text/chapter_196.html"
+        },
+        {
+          "seq": 200,
+          "title": "第198章 但为君故（102）",
+          "path": "extracted/07_龙族V_悼亡者的归来/200_第198章_但为君故（102）.txt",
+          "chars": 3294,
+          "epub_src": "OEBPS/Text/chapter_197.html"
+        },
+        {
+          "seq": 201,
+          "title": "第199章 但为君故（103）",
+          "path": "extracted/07_龙族V_悼亡者的归来/201_第199章_但为君故（103）.txt",
+          "chars": 3091,
+          "epub_src": "OEBPS/Text/chapter_198.html"
+        },
+        {
+          "seq": 202,
+          "title": "第200章 但为君故（104）",
+          "path": "extracted/07_龙族V_悼亡者的归来/202_第200章_但为君故（104）.txt",
+          "chars": 3451,
+          "epub_src": "OEBPS/Text/chapter_199.html"
+        },
+        {
+          "seq": 203,
+          "title": "第201章 但为君故（105）",
+          "path": "extracted/07_龙族V_悼亡者的归来/203_第201章_但为君故（105）.txt",
+          "chars": 3797,
+          "epub_src": "OEBPS/Text/chapter_200.html"
+        },
+        {
+          "seq": 204,
+          "title": "第202章 但为君故（106）",
+          "path": "extracted/07_龙族V_悼亡者的归来/204_第202章_但为君故（106）.txt",
+          "chars": 3260,
+          "epub_src": "OEBPS/Text/chapter_201.html"
+        },
+        {
+          "seq": 205,
+          "title": "第203章 但为君故（107）",
+          "path": "extracted/07_龙族V_悼亡者的归来/205_第203章_但为君故（107）.txt",
+          "chars": 3531,
+          "epub_src": "OEBPS/Text/chapter_202.html"
+        },
+        {
+          "seq": 206,
+          "title": "第204章 但为君故（108）",
+          "path": "extracted/07_龙族V_悼亡者的归来/206_第204章_但为君故（108）.txt",
+          "chars": 4038,
+          "epub_src": "OEBPS/Text/chapter_203.html"
+        },
+        {
+          "seq": 207,
+          "title": "第205章 但为君故（109）",
+          "path": "extracted/07_龙族V_悼亡者的归来/207_第205章_但为君故（109）.txt",
+          "chars": 3733,
+          "epub_src": "OEBPS/Text/chapter_204.html"
+        },
+        {
+          "seq": 208,
+          "title": "第206章 但为君故（110）",
+          "path": "extracted/07_龙族V_悼亡者的归来/208_第206章_但为君故（110）.txt",
+          "chars": 3464,
+          "epub_src": "OEBPS/Text/chapter_205.html"
+        },
+        {
+          "seq": 209,
+          "title": "第207章 但为君故（111）",
+          "path": "extracted/07_龙族V_悼亡者的归来/209_第207章_但为君故（111）.txt",
+          "chars": 4114,
+          "epub_src": "OEBPS/Text/chapter_206.html"
+        },
+        {
+          "seq": 210,
+          "title": "第208章 但为君故（112）",
+          "path": "extracted/07_龙族V_悼亡者的归来/210_第208章_但为君故（112）.txt",
+          "chars": 3261,
+          "epub_src": "OEBPS/Text/chapter_207.html"
+        },
+        {
+          "seq": 211,
+          "title": "第209章 但为君故（113）",
+          "path": "extracted/07_龙族V_悼亡者的归来/211_第209章_但为君故（113）.txt",
+          "chars": 3569,
+          "epub_src": "OEBPS/Text/chapter_208.html"
+        },
+        {
+          "seq": 212,
+          "title": "第210章 但为君故（114）",
+          "path": "extracted/07_龙族V_悼亡者的归来/212_第210章_但为君故（114）.txt",
+          "chars": 3597,
+          "epub_src": "OEBPS/Text/chapter_209.html"
+        },
+        {
+          "seq": 213,
+          "title": "第211章 但为君故（115）",
+          "path": "extracted/07_龙族V_悼亡者的归来/213_第211章_但为君故（115）.txt",
+          "chars": 3035,
+          "epub_src": "OEBPS/Text/chapter_210.html"
+        },
+        {
+          "seq": 214,
+          "title": "第212章 但为君故（116）",
+          "path": "extracted/07_龙族V_悼亡者的归来/214_第212章_但为君故（116）.txt",
+          "chars": 3617,
+          "epub_src": "OEBPS/Text/chapter_211.html"
+        },
+        {
+          "seq": 215,
+          "title": "第213章 但为君故（117）",
+          "path": "extracted/07_龙族V_悼亡者的归来/215_第213章_但为君故（117）.txt",
+          "chars": 3637,
+          "epub_src": "OEBPS/Text/chapter_212.html"
+        },
+        {
+          "seq": 216,
+          "title": "第214章 但为君故（118）",
+          "path": "extracted/07_龙族V_悼亡者的归来/216_第214章_但为君故（118）.txt",
+          "chars": 3432,
+          "epub_src": "OEBPS/Text/chapter_213.html"
+        },
+        {
+          "seq": 217,
+          "title": "第215章 但为君故（119）",
+          "path": "extracted/07_龙族V_悼亡者的归来/217_第215章_但为君故（119）.txt",
+          "chars": 3330,
+          "epub_src": "OEBPS/Text/chapter_214.html"
+        },
+        {
+          "seq": 218,
+          "title": "第216章 但为君故（120）",
+          "path": "extracted/07_龙族V_悼亡者的归来/218_第216章_但为君故（120）.txt",
+          "chars": 3437,
+          "epub_src": "OEBPS/Text/chapter_215.html"
+        },
+        {
+          "seq": 219,
+          "title": "第217章 但为君故（121）",
+          "path": "extracted/07_龙族V_悼亡者的归来/219_第217章_但为君故（121）.txt",
+          "chars": 3569,
+          "epub_src": "OEBPS/Text/chapter_216.html"
+        },
+        {
+          "seq": 220,
+          "title": "第218章 但为君故（122）",
+          "path": "extracted/07_龙族V_悼亡者的归来/220_第218章_但为君故（122）.txt",
+          "chars": 3510,
+          "epub_src": "OEBPS/Text/chapter_217.html"
+        },
+        {
+          "seq": 221,
+          "title": "第219章 但为君故（123）",
+          "path": "extracted/07_龙族V_悼亡者的归来/221_第219章_但为君故（123）.txt",
+          "chars": 3689,
+          "epub_src": "OEBPS/Text/chapter_218.html"
+        },
+        {
+          "seq": 222,
+          "title": "第220章 但为君故（124）",
+          "path": "extracted/07_龙族V_悼亡者的归来/222_第220章_但为君故（124）.txt",
+          "chars": 2833,
+          "epub_src": "OEBPS/Text/chapter_219.html"
+        },
+        {
+          "seq": 223,
+          "title": "第221章 但为君故（125）",
+          "path": "extracted/07_龙族V_悼亡者的归来/223_第221章_但为君故（125）.txt",
+          "chars": 3108,
+          "epub_src": "OEBPS/Text/chapter_220.html"
+        },
+        {
+          "seq": 224,
+          "title": "第222章 但为君故（126）",
+          "path": "extracted/07_龙族V_悼亡者的归来/224_第222章_但为君故（126）.txt",
+          "chars": 3390,
+          "epub_src": "OEBPS/Text/chapter_221.html"
+        },
+        {
+          "seq": 225,
+          "title": "第223章 但为君故（127）",
+          "path": "extracted/07_龙族V_悼亡者的归来/225_第223章_但为君故（127）.txt",
+          "chars": 3099,
+          "epub_src": "OEBPS/Text/chapter_222.html"
+        },
+        {
+          "seq": 226,
+          "title": "第224章 但为君故（128）",
+          "path": "extracted/07_龙族V_悼亡者的归来/226_第224章_但为君故（128）.txt",
+          "chars": 3120,
+          "epub_src": "OEBPS/Text/chapter_223.html"
+        },
+        {
+          "seq": 227,
+          "title": "第225章 但为君故（129）",
+          "path": "extracted/07_龙族V_悼亡者的归来/227_第225章_但为君故（129）.txt",
+          "chars": 3204,
+          "epub_src": "OEBPS/Text/chapter_224.html"
+        },
+        {
+          "seq": 228,
+          "title": "第226章 但为君故（130）",
+          "path": "extracted/07_龙族V_悼亡者的归来/228_第226章_但为君故（130）.txt",
+          "chars": 3107,
+          "epub_src": "OEBPS/Text/chapter_225.html"
+        },
+        {
+          "seq": 229,
+          "title": "第227章 但为君故（131）",
+          "path": "extracted/07_龙族V_悼亡者的归来/229_第227章_但为君故（131）.txt",
+          "chars": 3113,
+          "epub_src": "OEBPS/Text/chapter_226.html"
+        },
+        {
+          "seq": 230,
+          "title": "第228章 但为君故（132）",
+          "path": "extracted/07_龙族V_悼亡者的归来/230_第228章_但为君故（132）.txt",
+          "chars": 3580,
+          "epub_src": "OEBPS/Text/chapter_227.html"
+        },
+        {
+          "seq": 231,
+          "title": "第229章 但为君故（133）",
+          "path": "extracted/07_龙族V_悼亡者的归来/231_第229章_但为君故（133）.txt",
+          "chars": 3329,
+          "epub_src": "OEBPS/Text/chapter_228.html"
+        },
+        {
+          "seq": 232,
+          "title": "第230章 但为君故（134）",
+          "path": "extracted/07_龙族V_悼亡者的归来/232_第230章_但为君故（134）.txt",
+          "chars": 3246,
+          "epub_src": "OEBPS/Text/chapter_229.html"
+        },
+        {
+          "seq": 233,
+          "title": "第231章 但为君故（135）",
+          "path": "extracted/07_龙族V_悼亡者的归来/233_第231章_但为君故（135）.txt",
+          "chars": 3160,
+          "epub_src": "OEBPS/Text/chapter_230.html"
+        },
+        {
+          "seq": 234,
+          "title": "第232章 但为君故（136）",
+          "path": "extracted/07_龙族V_悼亡者的归来/234_第232章_但为君故（136）.txt",
+          "chars": 2757,
+          "epub_src": "OEBPS/Text/chapter_231.html"
+        },
+        {
+          "seq": 235,
+          "title": "第233章 但为君故（137）",
+          "path": "extracted/07_龙族V_悼亡者的归来/235_第233章_但为君故（137）.txt",
+          "chars": 2996,
+          "epub_src": "OEBPS/Text/chapter_232.html"
+        },
+        {
+          "seq": 236,
+          "title": "第234章 但为君故（138）",
+          "path": "extracted/07_龙族V_悼亡者的归来/236_第234章_但为君故（138）.txt",
+          "chars": 3083,
+          "epub_src": "OEBPS/Text/chapter_233.html"
+        },
+        {
+          "seq": 237,
+          "title": "第235章 致各位亲爱的读者",
+          "path": "extracted/07_龙族V_悼亡者的归来/237_第235章_致各位亲爱的读者.txt",
+          "chars": 845,
+          "epub_src": "OEBPS/Text/chapter_234.html"
+        }
+      ]
+    }
+  },
+  "total_chars": 2949079,
+  "total_files": 389
+}

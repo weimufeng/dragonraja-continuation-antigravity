@@ -1,0 +1,61 @@
+{
+  "project_title": "龙族续写（龙族V下 - 龙族VIII）",
+  "target_total_chars": 2850000,
+  "canon_cutpoint": "《龙族V·悼亡者的归来》第234章 但为君故（138）",
+  "next_chapter_number": 236,
+  "volumes": [
+    {
+      "id": "vol5_part2",
+      "title": "龙族V·悼亡者的归来（下）",
+      "target_chars": 580000,
+      "status": "in_progress"
+    },
+    {
+      "id": "vol6_part1",
+      "title": "龙族VI（上）[待完卷定名]",
+      "target_chars": 450000,
+      "status": "outlined"
+    },
+    {
+      "id": "vol6_part2",
+      "title": "龙族VI（下）[待完卷定名]",
+      "target_chars": 450000,
+      "status": "outlined"
+    },
+    {
+      "id": "vol7_part1",
+      "title": "龙族VII（上）[待完卷定名]",
+      "target_chars": 450000,
+      "status": "outlined"
+    },
+    {
+      "id": "vol7_part2",
+      "title": "龙族VII（下）[待完卷定名]",
+      "target_chars": 450000,
+      "status": "outlined"
+    },
+    {
+      "id": "vol8_part1",
+      "title": "龙族VIII（上）[待完卷定名]",
+      "target_chars": 400000,
+      "status": "outlined"
+    },
+    {
+      "id": "vol8_part2",
+      "title": "龙族VIII（下）[待完卷定名]",
+      "target_chars": 400000,
+      "status": "outlined"
+    }
+  ],
+  "chapters": [
+    {
+      "number": 235,
+      "volume_id": "vol5_part2",
+      "title": "第235章 但为君故（139）· 银弹与墓志铭",
+      "path": "drafts/05_龙族V_下/235_第235章_银弹与墓志铭.md",
+      "status": "reviewing",
+      "pov": ["汉高/贝奥武夫", "楚子航/苏恩曦/老布宁", "路明非/路麟城"],
+      "summary": "英灵殿内汉高以刻有1941珍珠港密约的银弹压服贝奥武夫获准下冰窖见弗拉梅尔，并点破男婴钥匙Gates赴俄的隐患；北西伯利亚界外卡塞尔空降猎杀组与俄军T-95坦克逼近气垫船，楚子航拔蜘蛛切迎战；避风港最终圣所内路明非同意推赴手术室进行识海切割，电梯上行瞬间，水银池中路鸣泽手指微动、昆古尼尔枪尖血珠坠落。"
+    }
+  ]
+}
